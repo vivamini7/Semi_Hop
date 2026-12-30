@@ -1,0 +1,9 @@
+{
+  "train_dependency_states": 24872,
+  "pilot_questions": 100,
+  "states": 139,
+  "skipped": 0,
+  "corpus": 21100,
+  "main_hits3": 30,
+  "pair_hits3": 113
+}

@@ -1,0 +1,72 @@
+{
+ "n_questions": 600,
+ "n_items": 2855,
+ "n_kept": 2619,
+ "n_dev_items": 406,
+ "src": {
+  "14b_none": 676,
+  "agree_none": 960,
+  "gold_match_7b": 623,
+  "drop": 236,
+  "14b_nogold": 64,
+  "14b_gold": 296
+ },
+ "none_share": 0.6247,
+ "by_grp": {
+  "2wiki_bridge_comparison": {
+   "gold_match_7b": 183,
+   "14b_gold": 82,
+   "14b_none": 112,
+   "drop": 20,
+   "agree_none": 58,
+   "14b_nogold": 4
+  },
+  "2wiki_comparison": {
+   "gold_match_7b": 96,
+   "drop": 18,
+   "14b_gold": 39,
+   "14b_none": 32,
+   "agree_none": 16
+  },
+  "2wiki_compositional": {
+   "gold_match_7b": 99,
+   "14b_none": 15,
+   "agree_none": 71,
+   "14b_nogold": 4,
+   "drop": 7,
+   "14b_gold": 29
+  },
+  "2wiki_inference": {
+   "14b_none": 43,
+   "agree_none": 101,
+   "drop": 17,
+   "14b_gold": 17,
+   "gold_match_7b": 22
+  },
+  "musique_2hop": {
+   "gold_match_7b": 83,
+   "drop": 38,
+   "agree_none": 187,
+   "14b_none": 59,
+   "14b_gold": 42,
+   "14b_nogold": 22
+  },
+  "musique_3hop": {
+   "gold_match_7b": 70,
+   "drop": 58,
+   "agree_none": 226,
+   "14b_gold": 39,
+   "14b_none": 193,
+   "14b_nogold": 13
+  },
+  "musique_4hop": {
+   "14b_none": 222,
+   "drop": 78,
+   "14b_gold": 48,
+   "gold_match_7b": 70,
+   "agree_none": 301,
+   "14b_nogold": 21
+  }
+ },
+ "v7_quote_fail": 53
+}

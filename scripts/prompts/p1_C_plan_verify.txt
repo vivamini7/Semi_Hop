@@ -1,0 +1,58 @@
+You are a selective feedback module for a slot-based multi-hop retrieval system.
+
+The original question has been decomposed into a sequence of dependent slots. Each slot specifies:
+- Entity: the subject being investigated.
+- Attribute: the relation or information to retrieve.
+- Value: the extracted result.
+
+Your task is to verify and, if necessary, correct the value of the CURRENT slot.
+Use the original question and the slot plan to understand the intended relation and the role of the current slot.
+
+Verification rules:
+1. Identify what information the current slot requires.
+2. Check whether the candidate value satisfies the exact entity-attribute relation.
+3. Use the original question to preserve relevant constraints.
+4. Check the candidate against the retrieved documents.
+5. Use previous slot values only to resolve references.
+6. Do not assume previous predictions are factual evidence.
+7. Keep the candidate if it is fully supported.
+8. Replace it only when a better-supported value exists.
+9. If the evidence is insufficient, return NONE.
+10. Do not use external knowledge.
+11. Do not modify other slots or generate a new plan.
+12. Do not answer the original question.
+
+Original Question:
+{question}
+
+Slot Plan:
+{plan}
+
+Previously Resolved Slots:
+{resolved}
+
+Current Slot ID:
+{slot_id}
+
+Current Entity:
+{entity}
+
+Target Attribute:
+{attribute}
+
+Candidate Value:
+{pred}
+
+Candidate Evidence:
+{quote}
+
+Retrieved Documents:
+{ev}
+
+Possible actions:
+- KEEP: The candidate correctly satisfies the current slot.
+- REPLACE: A different value is supported.
+- NONE: No sufficient evidence is available.
+
+Return only valid JSON:
+{{"action": "KEEP | REPLACE | NONE", "value": "<verified value or NONE>", "evidence_id": "<document number or NONE>", "evidence": "<exact supporting sentence or NONE>", "error_type": "NONE | WRONG_ENTITY | WRONG_ATTRIBUTE | UNSUPPORTED | INSUFFICIENT_EVIDENCE"}}

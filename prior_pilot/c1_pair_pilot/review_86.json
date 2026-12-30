@@ -1,0 +1,1461 @@
+[
+ {
+  "id": "2hop__133241_33564",
+  "step": 2,
+  "main": "in what era was the company known as the manufacturer of agni v founded",
+  "original_subquestion": "During what era was #1 founded?",
+  "target": "during what era was founded",
+  "candidates": [
+   "founded by",
+   "country",
+   "manufacturer",
+   "what year was the end of",
+   "whose return to resulted in the company s reorganization"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "설립자는 설립 시기가 아님"
+ },
+ {
+  "id": "2hop__32254_84601",
+  "step": 2,
+  "main": "when did the spacecraft that detected storms on neptune leave our solar system",
+  "original_subquestion": "when did #1 leave our solar system",
+  "target": "when did leave our solar system",
+  "candidates": [
+   "what spacecraft used the gravitational pull of the planet",
+   "when did leave the british empire",
+   "original language of film or tv show",
+   "which country in loc recently voted to leave",
+   "father"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__31585_61048",
+  "step": 2,
+  "main": "who was the us physicist who directed the project that developed the first atomic bomb at the same place where feynman worked on water boiler",
+  "original_subquestion": "united states physicist who directed the project at #1 that developed the first atomic bomb",
+  "target": "org physicist who directed the project at that developed the first atomic bomb",
+  "candidates": [
+   "who was the pilot who dropped the atomic bomb on",
+   "director",
+   "who was the gpe president when was bombed",
+   "who piloted the plane that dropped the bomb on",
+   "what kind of plane dropped the bomb on"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "director만으로 프로젝트·직무가 특정되지 않음"
+ },
+ {
+  "id": "2hop__800166_156034",
+  "step": 2,
+  "main": "what is the river where long spruce generating station is located a tributary of",
+  "original_subquestion": "What is #1 a tributary of?",
+  "target": "what is a tributary of",
+  "candidates": [
+   "where is the ark that was built in",
+   "which continent is on",
+   "owned by",
+   "where did the name fried chicken come from",
+   "the only true city that exhibited an urban lifestyle in in the late 1800s was"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__7046_44085",
+  "step": 2,
+  "main": "what was the old show that was named after a character that walt disney created in 1928 called",
+  "original_subquestion": "what was the old #1 show called",
+  "target": "what was the old show called",
+  "candidates": [
+   "who is by",
+   "the was named for whom",
+   "what network first aired",
+   "cast member",
+   "located in the administrative territorial entity"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__13986_40169",
+  "step": 2,
+  "main": "what year did the storm hit the fleet of the person that henry fought a short war with in 1183",
+  "original_subquestion": "What year did the storm hit #1 's fleet?",
+  "target": "what year did the storm hit s fleet",
+  "candidates": [
+   "what year did start",
+   "in what year did die",
+   "when did the gpe go to war with",
+   "in what year did become independent",
+   "place of birth"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__46550_85990",
+  "step": 2,
+  "main": "who were the leaders of the opposition of the party that controlled the house of representatives in 2002",
+  "original_subquestion": "who were the leaders of the opposition #1",
+  "target": "who were the leaders of the opposition",
+  "candidates": [
+   "who are the two leaders of the opposition in",
+   "how many house of representatives are there in",
+   "who controlled before the gpe stepped in",
+   "when did gpe became a colony of",
+   "minister to who negotiated a treaty in 1795"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "2hop__810411_159673",
+  "step": 2,
+  "main": "what other film is the cast member of now you see him now you don t a character for",
+  "original_subquestion": "#1 is a character in which film?",
+  "target": "is a character in which film",
+  "candidates": [
+   "cast member",
+   "sibling",
+   "what year did win best actress",
+   "original language of film or tv show",
+   "where did live when he died"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__384238_74735",
+  "step": 2,
+  "main": "what song did paul mccartney write for sean lennon s siblings",
+  "original_subquestion": "what song did paul mccartney wrote for #1",
+  "target": "what song did person wrote for",
+  "candidates": [
+   "what song did write for person",
+   "what song did wrote for org bieber",
+   "who did wrote the song something for",
+   "father",
+   "how did the japanese win"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "2hop__559273_152023",
+  "step": 2,
+  "main": "what label was responsible for the performer of delta hardware",
+  "original_subquestion": "What label was responsible for #1 ?",
+  "target": "what label was responsible for",
+  "candidates": [
+   "record label",
+   "when was taken by the british",
+   "where did the name fried chicken come from",
+   "where can you find the show org",
+   "how many number 1 hits did have"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "2hop__85463_66122",
+  "step": 2,
+  "main": "when did the stalemate happen in the war where un troops approached the yalu river",
+  "original_subquestion": "when did #1 became a stalemate",
+  "target": "when did became a stalemate",
+  "candidates": [
+   "in what year did the unification of happen",
+   "why did the battle of happen",
+   "when did the museum of open",
+   "what country released the",
+   "what country is known for its and muslims"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__123166_47134",
+  "step": 2,
+  "main": "what is the mascot of william j ripple s university",
+  "original_subquestion": "what is the mascot of #1",
+  "target": "what is the mascot of",
+  "candidates": [
+   "what is the name of s mascot",
+   "located in the administrative territorial entity",
+   "who was in charge of",
+   "which is the body of water by",
+   "shares border with"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "2hop__859431_18803",
+  "step": 2,
+  "main": "in april 2010 what did the company owned by mv macoma announce it was in the process of doing",
+  "original_subquestion": "#1 announced it was in the process of doing what in April 2010?",
+  "target": "announced it was in the process of doing what in april 2010",
+  "candidates": [
+   "what country was in",
+   "owned by",
+   "how many ipods did reveal it sold in april of 2007",
+   "what amount of teus did handle in 2010",
+   "record label"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__796221_18803",
+  "step": 2,
+  "main": "what did mv rapana s owner announce it was the process of doing in april 2010",
+  "original_subquestion": "#1 announced it was in the process of doing what in April 2010?",
+  "target": "announced it was in the process of doing what in april 2010",
+  "candidates": [
+   "what country was in",
+   "country of citizenship",
+   "how many ipods did reveal it sold in april of 2007",
+   "what was before it was a commonwealth",
+   "educated at"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__7906_78851",
+  "step": 2,
+  "main": "which professional sports team would you not see play a home game where jim foster came up with the idea for arena football",
+  "original_subquestion": "which professional sports team would you not see play a home game in #1",
+  "target": "which professional sports team would you not see play a home game in",
+  "candidates": [
+   "when did come up with the idea of star wars",
+   "where did the name fried chicken come from",
+   "child",
+   "when did go to person",
+   "in which direction would you travel from to reach org"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__460091_405771",
+  "step": 2,
+  "main": "what taxa is ommatidae part of",
+  "original_subquestion": "#1 >> parent taxon",
+  "target": "parent taxon",
+  "candidates": [
+   "part of",
+   "the continent of is what",
+   "what part of gpe is",
+   "located in the administrative territorial entity",
+   "capital"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__22885_160040",
+  "step": 2,
+  "main": "who is the guy defending stuff from the religious scripture that fits into a large loose definition of legal literature",
+  "original_subquestion": "Who is the guy defending this stuff from the #1 ?",
+  "target": "who is the guy defending this stuff from the",
+  "candidates": [
+   "place of birth",
+   "record label",
+   "spouse",
+   "in what city did die",
+   "located in the administrative territorial entity"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__37656_36240",
+  "step": 2,
+  "main": "what specific part of the document that is the highest authority in protestantism for morals reference mary",
+  "original_subquestion": "What specific part the #1 does this document reference for Mary ?",
+  "target": "what specific part the does this document reference for person",
+  "candidates": [
+   "what is the passport issuing authority in",
+   "who was given authority under the to choose the president in 1824",
+   "the shift away from what genre of is person credited for",
+   "which court is the highest court in",
+   "who has over sight of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__135993_160249",
+  "step": 2,
+  "main": "in which years did the war with the person who the ioannina national airport is name after occur",
+  "original_subquestion": "In which years did the war with #1 occur?",
+  "target": "in which years did the war with occur",
+  "candidates": [
+   "when did the gpe go to war with",
+   "lived from what year to what year",
+   "who was the president when was purchased",
+   "located in the administrative territorial entity",
+   "place of death"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "전쟁 개시 시점은 전쟁 기간과 다름"
+ },
+ {
+  "id": "2hop__403580_37168",
+  "step": 2,
+  "main": "according to qs world university rankings what is the ranking of the place that employed said ashour",
+  "original_subquestion": "According to QS World University Rankings where does #1 rank?",
+  "target": "according to org where does rank",
+  "candidates": [
+   "what rank is in population",
+   "what is s ranking among the continents",
+   "where is or org ranked among the world s best colleges and universities",
+   "located in the administrative territorial entity",
+   "where did org rank in its 2015 2016 university rankings"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "대학 순위는 있으나 QS 기준 누락"
+ },
+ {
+  "id": "2hop__226204_69048",
+  "step": 2,
+  "main": "who is the chief judge of friday osanebi s birthplace",
+  "original_subquestion": "who is the chief judge of #1",
+  "target": "who is the chief judge of",
+  "candidates": [
+   "what is the name of the chief justice of",
+   "place of death",
+   "what is the name of chief minister of",
+   "who is the chief justice of today",
+   "when did quit as a judge"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "2hop__80546_75184",
+  "step": 2,
+  "main": "who played the girlfriend of the actor who played marlene mcfly in back to the future",
+  "original_subquestion": "who played #1 girlfriend in back to the future",
+  "target": "who played girlfriend in back to the future",
+  "candidates": [
+   "who played opie on the show",
+   "where is from in the terminal",
+   "who played briscoe darling on the show",
+   "who plays on hell on wheels",
+   "performer"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "배우를 찾지만 배역과 작품이 다름"
+ },
+ {
+  "id": "2hop__35137_22899",
+  "step": 2,
+  "main": "what age did the writer of the canon of medicine learn the entire quran",
+  "original_subquestion": "By what age had #1 learned the entire Quran?",
+  "target": "by what age had learned the entire gpe",
+  "candidates": [
+   "what age did start person",
+   "in what year did die",
+   "record label",
+   "place of birth",
+   "what college did go to"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__35137_22940",
+  "step": 2,
+  "main": "what is the book of healing by the writer of the canon of medicine referred to in arabic",
+  "original_subquestion": "What is #1 's Book of Healing referred to in Arabic?",
+  "target": "what is s work_of_art referred to in arabic",
+  "candidates": [
+   "in what year did die",
+   "record label",
+   "place of birth",
+   "what song did write for person",
+   "military branch"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__242045_2684",
+  "step": 2,
+  "main": "what law was passed by maria shriver s husband",
+  "original_subquestion": "What was the name of the law passed by #1 ?",
+  "target": "what was the name of the law passed by",
+  "candidates": [
+   "when did pass the no smoking laws",
+   "spouse",
+   "when was created",
+   "place of death",
+   "where did the hurricane maria hit"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__412633_15781",
+  "step": 2,
+  "main": "who along with the author of an essay on the history of civil society criticized the idea of social contract theorists",
+  "original_subquestion": "Who, along with #1 , criticized the idea of social contract theorists?",
+  "target": "who along with criticized the idea of social contract theorists",
+  "candidates": [
+   "when did come up with the idea of star wars",
+   "place of birth",
+   "educated at",
+   "when did first use the word evolution in on org",
+   "founded by"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__725233_150107",
+  "step": 2,
+  "main": "who published communications of the publisher of the mobile computing and communications review",
+  "original_subquestion": "Who published Communications of the #1 ?",
+  "target": "who published communications of the",
+  "candidates": [
+   "who was the first president of",
+   "which year witnessed the formation of",
+   "founded by",
+   "where is coach going",
+   "who is the mayor of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__5658_25002",
+  "step": 2,
+  "main": "how long did the pact last between kravchuk and the person who signed the decree suspending the communist party of the russian sfsr",
+  "original_subquestion": "How long lasting was the pact between Kravchuk and #1 ?",
+  "target": "how long lasting was the pact between loc and",
+  "candidates": [
+   "who signed the declaration of independence from",
+   "who signed the treaty to purchase from gpe",
+   "member of political party",
+   "for how long did the alternate different broadcasting systems",
+   "how long had held a monopoly on casino gambling"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__65576_80026",
+  "step": 2,
+  "main": "who played the spoilt character in charlie and the chocolate factory",
+  "original_subquestion": "who played #1 in willy wonka and the chocolate factory",
+  "target": "who played in willy wonka and the chocolate factory",
+  "candidates": [
+   "performer",
+   "who played on walk the line",
+   "where does the snake river in start",
+   "record label",
+   "who was in home and away"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "performer는 특정 영화의 특정 배역보다 넓음"
+ },
+ {
+  "id": "2hop__207597_73244",
+  "step": 2,
+  "main": "where is the origin of the caledon river",
+  "original_subquestion": "where is the origin of #1",
+  "target": "where is the origin of",
+  "candidates": [
+   "when did first use the word evolution in on org",
+   "educated at",
+   "the was named for whom",
+   "genre",
+   "where were s paternal grandparents come from"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__713299_55227",
+  "step": 2,
+  "main": "who plays the wife of a here comes the boom cast member in the movie grown ups",
+  "original_subquestion": "who plays #1 wife in the movie grown ups",
+  "target": "who plays wife in the movie grown ups",
+  "candidates": [
+   "who plays in the movie i can only imagine",
+   "spouse",
+   "cast member",
+   "who is the mother of",
+   "who was the president of the russian republic at the time of the disintegration of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "배우/배우자는 있으나 작품 속 아내 배역 조건 누락"
+ },
+ {
+  "id": "2hop__247353_55227",
+  "step": 2,
+  "main": "who plays the wife of here comes the boom s screenwriter in grown ups",
+  "original_subquestion": "who plays #1 wife in the movie grown ups",
+  "target": "who plays wife in the movie grown ups",
+  "candidates": [
+   "spouse",
+   "who plays in doctor who",
+   "who is the mother of",
+   "who plays in the man who invented christmas",
+   "who plays in the movie i can only imagine"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "작품과 배역 조건 누락"
+ },
+ {
+  "id": "3hop1__406043_831637_91775",
+  "step": 3,
+  "main": "what does seal stand for in the seals of the service operating list of destroyer classes of the operator of uss peril",
+  "original_subquestion": "what does seal stand for in #2 seals",
+  "target": "what does seal stand for in seals",
+  "candidates": [
+   "operator",
+   "is a list of",
+   "what does mean",
+   "what effort was the canadian military known for in",
+   "what is s third busiest airport"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "의미 설명은 약어의 완전한 명칭보다 넓음"
+ },
+ {
+  "id": "3hop1__458916_651917_47686",
+  "step": 3,
+  "main": "where do greyhound buses leave from in the birthplace of spirit if s performer",
+  "original_subquestion": "where do greyhound buses leave from in #2",
+  "target": "where do greyhound buses leave from in",
+  "candidates": [
+   "when did blue man group start in",
+   "located in the administrative territorial entity",
+   "when did hurricane sandy hit",
+   "what was the first hotel built in",
+   "who owns the south point casino"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__132957_295815_40768",
+  "step": 3,
+  "main": "when did the maker of the acura legend the manufacturer of toyopet master and nissan open us assembly plants",
+  "original_subquestion": "When did #1 , #2 and Nissan open US assembly plants?",
+  "target": "when did and org open gpe assembly plants",
+  "candidates": [
+   "when did split from",
+   "place of death",
+   "in who picks the prime minister",
+   "in what year was the suspension of the death penalty in ended",
+   "how many publix stores are there in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__652852_2053_52946",
+  "step": 2,
+  "main": "when is celebrity big brother coming to the network that along with abc and the distributor of the cube is one of the the major broadcasters based in new york",
+  "original_subquestion": "Along with ABC and #1 , what other major broadcaster is based in New York?",
+  "target": "along with org and what other major broadcaster is based in gpe",
+  "candidates": [
+   "in what city are corporate offices located",
+   "original broadcaster",
+   "what television network originally aired the show",
+   "when did announce the remastered release of star trek for tv",
+   "where did play in gpe"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__652852_2053_52946",
+  "step": 3,
+  "main": "when is celebrity big brother coming to the network that along with abc and the distributor of the cube is one of the the major broadcasters based in new york",
+  "original_subquestion": "when is celebrity big brother coming to #2",
+  "target": "when is celebrity big brother coming to",
+  "candidates": [
+   "what channel is in gpe",
+   "when was gpe annexed by",
+   "along with the what major power recognized person s government at an early date",
+   "along with the what major power recognized s government at an early date",
+   "what was the population of in 2014"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__655849_223623_162182",
+  "step": 3,
+  "main": "in what region of the country containing a lưới is the birthplace of john phan located",
+  "original_subquestion": "In what region of #1 is #2 located?",
+  "target": "in what region of is located",
+  "candidates": [
+   "what region of the country is in",
+   "country",
+   "in what region of the country is located",
+   "what was the pantheon in used for",
+   "place of birth"
+  ],
+  "equivalent_candidate": 3,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "3hop1__751782_2053_5289",
+  "step": 2,
+  "main": "what uk label was bought by the broadcast company that along with abc and the original network of undercovers is one of the major broadcasters based in new york",
+  "original_subquestion": "Along with ABC and #1 , what other major broadcaster is based in New York?",
+  "target": "along with org and what other major broadcaster is based in gpe",
+  "candidates": [
+   "original broadcaster",
+   "performer",
+   "when did first sing gpe gpe",
+   "what television network originally aired the show",
+   "along with gpe and gpe in what loc country do somali people live"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__751782_2053_5289",
+  "step": 3,
+  "main": "what uk label was bought by the broadcast company that along with abc and the original network of undercovers is one of the major broadcasters based in new york",
+  "original_subquestion": "What lable was bought by #2 in the UK?",
+  "target": "what lable was bought by in the gpe",
+  "candidates": [
+   "what channel is in gpe",
+   "when was gpe annexed by",
+   "along with the what major power recognized person s government at an early date",
+   "which is the body of water by",
+   "along with the what major power recognized s government at an early date"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__152880_131926_90707",
+  "step": 3,
+  "main": "where does the body of water by the city astronautalis is from and the ohio river meet",
+  "original_subquestion": "where does #2 and ohio river meet",
+  "target": "where does and gpe river meet",
+  "candidates": [
+   "which is the body of water by",
+   "where does the columbia river meet",
+   "country in the middle of",
+   "country",
+   "the african prime minister who first came to power in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "강의 합류 관계는 있으나 다른 강을 지정"
+ },
+ {
+  "id": "3hop2__91678_90098_10557",
+  "step": 3,
+  "main": "what was the form of the language that the last name sylvester comes from used in the era of the first holy roman emperor later known as",
+  "original_subquestion": "What was the #2 of #1 's era later known as?",
+  "target": "what was the of s era later known as",
+  "candidates": [
+   "spouse",
+   "are these other languages learned in the as popular as",
+   "who has been designated as the first emperor of",
+   "was founded by an explorer with what last name",
+   "position held"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__326964_7721_7713",
+  "step": 3,
+  "main": "how long had the city at the center of east asia during the north south division been the capitol city of yaxing coach s headquarters location",
+  "original_subquestion": "How long had #2 been the capital city of #1 ?",
+  "target": "how long had been the capital city of",
+  "candidates": [
+   "in what year was conquered",
+   "when was the circus maximus built in",
+   "who has been designated as the first emperor of",
+   "by which century had started becoming a prominent capital city",
+   "what was the pantheon in used for"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__312146_720914_27537",
+  "step": 3,
+  "main": "why did roncali leave the city where the creator of vanity died",
+  "original_subquestion": "Why did Roncalli leave #2 ?",
+  "target": "why did person leave",
+  "candidates": [
+   "when did begin following a monotheistic religion",
+   "when gpe sealed off the city of",
+   "what was the pantheon in used for",
+   "how many people are in the executive branch org in",
+   "what major department store operates in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__796649_720914_27537",
+  "step": 3,
+  "main": "why did roncalli leave the city where the creator of flora died",
+  "original_subquestion": "Why did Roncalli leave #2 ?",
+  "target": "why did person leave",
+  "candidates": [
+   "when did begin following a monotheistic religion",
+   "when gpe sealed off the city of",
+   "what was the pantheon in used for",
+   "how many people are in the executive branch org in",
+   "what major department store operates in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__326964_789654_7713",
+  "step": 3,
+  "main": "how long had mao yushi s birthplace been the capitol city of yaxing coach s headquarters location",
+  "original_subquestion": "How long had #2 been the capital city of #1 ?",
+  "target": "how long had been the capital city of",
+  "candidates": [
+   "what is the capital of",
+   "located in the administrative territorial entity",
+   "headquarters location",
+   "how long is the border with",
+   "how long was become human in development for"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__326964_573858_7713",
+  "step": 3,
+  "main": "how long had china sunergy s headquarters location been the capitol city of yaxing coach s headquarters location",
+  "original_subquestion": "How long had #2 been the capital city of #1 ?",
+  "target": "how long had been the capital city of",
+  "candidates": [
+   "headquarters location",
+   "country",
+   "producer",
+   "when was way down by released",
+   "what is the capital of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__462960_160545_34754",
+  "step": 3,
+  "main": "what does the us believe caused the country of the birthplace of pao sarasin to help japan",
+  "original_subquestion": "What does the U.S. believe caused #2 to help Japan?",
+  "target": "what does the gpe believe caused to help gpe",
+  "candidates": [
+   "what did the thuringian miners do to help",
+   "place of birth",
+   "country",
+   "when was bombed",
+   "which is the body of water by"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__604991_339990_54675",
+  "step": 3,
+  "main": "what mountain can you see from portland in the state where frozen run s county is located",
+  "original_subquestion": "what mountain can you see from portland #2",
+  "target": "what mountain can you see from gpe",
+  "candidates": [
+   "part of",
+   "country",
+   "capital",
+   "located in the administrative territorial entity",
+   "what state is millbrook located"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__127483_19639_10557",
+  "step": 3,
+  "main": "what was the language auctor comes from during the era of the king who united the tribes in the 9th century later known as",
+  "original_subquestion": "What was the #1 of #2 's era later known as?",
+  "target": "what was the of s era later known as",
+  "candidates": [
+   "the people that lived in the british isles during the era spoke which language",
+   "child",
+   "followed by",
+   "who was the king of that abdicated",
+   "are these other languages learned in the as popular as"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop2__809962_89048_66294",
+  "step": 3,
+  "main": "who played the man named identically to the singer of is she really going out with him in the movie about the composer of speechless",
+  "original_subquestion": "who played #2 in the #1 movie",
+  "target": "who played in the movie",
+  "candidates": [
+   "who was in charge of",
+   "in what place did die",
+   "country of citizenship",
+   "the rhine forms the border between and what other country",
+   "country"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__765388_42197_18397",
+  "step": 2,
+  "main": "where did the arguer that vadim spiridonov s country of citizenship had become an imperialist power declare he would intervene in the korean conflict",
+  "original_subquestion": "Who argued that the #1 had itself become an imperialist power?",
+  "target": "who argued that the had itself become an imperialist power",
+  "candidates": [
+   "when did became an american territory",
+   "country of citizenship",
+   "when did the become an olympic sport",
+   "where is located on the map",
+   "residence"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__765388_42197_18397",
+  "step": 3,
+  "main": "where did the arguer that vadim spiridonov s country of citizenship had become an imperialist power declare he would intervene in the korean conflict",
+  "original_subquestion": "Where did #2 declare that he would intervene in the Korean conflict?",
+  "target": "where did declare that he would intervene in the korean conflict",
+  "candidates": [
+   "country of citizenship",
+   "when did become an open carry state",
+   "what did gpe and call event",
+   "when did the y pestis reach",
+   "when did become an ally in ww2"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__373866_5189_63702",
+  "step": 2,
+  "main": "when did the u s and the country in effective control of political and military functions of the group the people s socialist republic of albania was a member of become allies",
+  "original_subquestion": "Which nation was in effective control of both political and military functions of #1 ?",
+  "target": "which nation was in effective control of both political and military functions of",
+  "candidates": [
+   "when did the gpe and become allies",
+   "when did became a member of caricom",
+   "country",
+   "member of political party",
+   "when did become a member of opec"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__73796_87694_124169",
+  "step": 2,
+  "main": "when did the governorship end of the city that contains the basilica named after the saint who was the apostle that was crucified upside down",
+  "original_subquestion": "st. #1 ’s basilica the head of the catholic religion is located in",
+  "target": "st s basilica the head of the catholic religion is located in",
+  "candidates": [
+   "on what date did person of end",
+   "who is the city of named after",
+   "shares border with",
+   "is the exact reason known that got person for",
+   "where is located on the map"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "일반 위치는 있으나 해당 성인과 바실리카의 연결 누락"
+ },
+ {
+  "id": "3hop1__73796_87694_124169",
+  "step": 3,
+  "main": "when did the governorship end of the city that contains the basilica named after the saint who was the apostle that was crucified upside down",
+  "original_subquestion": "On what date did Governor of #2 end?",
+  "target": "on what date did governor of end",
+  "candidates": [
+   "who was the first governor of the state of",
+   "named after",
+   "capital",
+   "when was s org established",
+   "place of birth"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__860115_798482_131926_89261",
+  "step": 4,
+  "main": "where does the river by the city sharing a border with elizabeth berg s birthplace empty into the gulf of mexico",
+  "original_subquestion": "where does #3 empty into the gulf of mexico",
+  "target": "where does empty into loc",
+  "candidates": [
+   "country",
+   "when did the capital of gpe moved from to",
+   "name s first org chartered company",
+   "where does snow fall in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop2__161324_14670_8987_8529",
+  "step": 3,
+  "main": "a country s military branch the equivalent of which in the us contains the air defense artillery was unprepared for the invasion of the country occupied by the nazi s when was the word slavs used in the national anthem of the unprepared country",
+  "original_subquestion": "What #2 was unprepared for the invasion of #1 ?",
+  "target": "what was unprepared for the invasion of",
+  "candidates": [
+   "what is the equivalent of the",
+   "when was the national anthem of written",
+   "when was occupied by gpe in gpe",
+   "what is the name of the national anthem of",
+   "who is the current prime minister of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop2__161324_14670_8987_8529",
+  "step": 4,
+  "main": "a country s military branch the equivalent of which in the us contains the air defense artillery was unprepared for the invasion of the country occupied by the nazi s when was the word slavs used in the national anthem of the unprepared country",
+  "original_subquestion": "When was the word \"Slavs\" used in the national anthem of #3 ?",
+  "target": "when was the word slavs used in the national anthem of",
+  "candidates": [
+   "located in the administrative territorial entity",
+   "when was gpe annexed by",
+   "what other system does use",
+   "country",
+   "instance of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop2__567956_14670_8987_8529",
+  "step": 3,
+  "main": "normalization occurred in country a that invaded country b because the military branch that air defense artillery is part of was unprepared when was the word slavs used in the national anthem of country b",
+  "original_subquestion": "What #2 was unprepared for the invasion of #1 ?",
+  "target": "what was unprepared for the invasion of",
+  "candidates": [
+   "when was appointed general of",
+   "when was the national anthem of written",
+   "military branch",
+   "who was in charge of",
+   "what is the name of the national anthem of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop2__567956_14670_8987_8529",
+  "step": 4,
+  "main": "normalization occurred in country a that invaded country b because the military branch that air defense artillery is part of was unprepared when was the word slavs used in the national anthem of country b",
+  "original_subquestion": "When was the word \"Slavs\" used in the national anthem of #3 ?",
+  "target": "when was the word slavs used in the national anthem of",
+  "candidates": [
+   "when was colonized by",
+   "military branch",
+   "what term is used in and the to refer to an institution like a german fachhochschule",
+   "what other system does use",
+   "who claimed a homeland in parts of turkey and"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__159467_725495_49925_349426",
+  "step": 3,
+  "main": "who married the man who wanted to reform the institution behind the denomination constituting 12 6 of christians in new zealand",
+  "original_subquestion": "who wanted #2 to reform and address",
+  "target": "who wanted to reform and address",
+  "candidates": [
+   "spouse",
+   "when did marriage become a sacrament in the church",
+   "country of citizenship",
+   "educated at",
+   "military branch"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__31050_725495_49925_267352",
+  "step": 3,
+  "main": "what movement did the person who wanted to reform and address the church that the general population converted to lead",
+  "original_subquestion": "who wanted #2 to reform and address",
+  "target": "who wanted to reform and address",
+  "candidates": [
+   "country of citizenship",
+   "military branch",
+   "country",
+   "who defeated the last song emperor of",
+   "when was appointed general of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop3__650050_88460_30152_20999",
+  "step": 2,
+  "main": "how were people from whom the new coins were a proclamation of independence by the somali muslim ajuran empire expelled from the natural boundary between thailand and a doi s country",
+  "original_subquestion": "what natural boundary lies between thailand and #1",
+  "target": "what natural boundary lies between gpe and",
+  "candidates": [
+   "who signed the declaration of independence from",
+   "what south american country did discover",
+   "what year did die",
+   "along with gpe and gpe in what loc country do somali people live",
+   "how many people died as a result of the fighting betwen armenia and"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop3__650050_88460_30152_20999",
+  "step": 4,
+  "main": "how were people from whom the new coins were a proclamation of independence by the somali muslim ajuran empire expelled from the natural boundary between thailand and a doi s country",
+  "original_subquestion": "How were the #3 expelled from #2 ?",
+  "target": "how were the expelled from",
+  "candidates": [
+   "how many live in",
+   "who is s mother",
+   "who is the new elected president of",
+   "what percent were born outside of",
+   "country"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop3__507819_88460_30152_20999",
+  "step": 2,
+  "main": "how were the same people who the somali muslim ajuran empire declared independence from expelled from the natural boundary between thailand and the country where route 3 is found",
+  "original_subquestion": "what natural boundary lies between thailand and #1",
+  "target": "what natural boundary lies between gpe and",
+  "candidates": [
+   "who signed the declaration of independence from",
+   "how many people died as a result of the fighting betwen armenia and",
+   "along with gpe and gpe in what loc country do somali people live",
+   "country of citizenship",
+   "where did s person occur"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop3__507819_88460_30152_20999",
+  "step": 4,
+  "main": "how were the same people who the somali muslim ajuran empire declared independence from expelled from the natural boundary between thailand and the country where route 3 is found",
+  "original_subquestion": "How were the #3 expelled from #2 ?",
+  "target": "how were the expelled from",
+  "candidates": [
+   "when did muslim armies invade and",
+   "how many live in",
+   "when did gpe enter",
+   "when did gpe gain independence from",
+   "when did ukraine gain independence from"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop2__71753_729371_70784_61381",
+  "step": 3,
+  "main": "when was the region immediately north of the region home to israel and the location of operation earnest will established",
+  "original_subquestion": "what region lies immediately to the north of #1 and #2",
+  "target": "what region lies immediately to the north of and",
+  "candidates": [
+   "located in the administrative territorial entity",
+   "country",
+   "what nation provided the most legal immigrants to in the",
+   "the explorer accurately mapped the coasts of and",
+   "how did vote in the eu referendum"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__342858_131850_33952_34109",
+  "step": 2,
+  "main": "what is the pbs station in the second largest city in the state where yuma s library district is located",
+  "original_subquestion": "Which state is #1 Library District located?",
+  "target": "which state is gpe located",
+  "candidates": [
+   "what is the second largest library in",
+   "what is the largest city in",
+   "what is the name of the large city in southeastern",
+   "how many square miles is",
+   "what is the name of the waterfall in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__342858_131850_33952_34109",
+  "step": 3,
+  "main": "what is the pbs station in the second largest city in the state where yuma s library district is located",
+  "original_subquestion": "What is the second largest city in #2 ?",
+  "target": "what is the second largest city in",
+  "candidates": [
+   "when did the second world war end in",
+   "performer",
+   "capital",
+   "when was the mgm grand built in",
+   "which was the first tube station in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__342858_131850_33952_34109",
+  "step": 4,
+  "main": "what is the pbs station in the second largest city in the state where yuma s library district is located",
+  "original_subquestion": "What is #3 's PBS station?",
+  "target": "what is s org station",
+  "candidates": [
+   "country",
+   "when was way down by released",
+   "how many live in",
+   "when did the second world war end in",
+   "instance of"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__105401_17130_70784_61381",
+  "step": 3,
+  "main": "when was the region immediately north of the region of the country in strangers no more and the persian gulf established",
+  "original_subquestion": "what region lies immediately to the north of #2 and the persian gulf",
+  "target": "what region lies immediately to the north of and loc",
+  "candidates": [
+   "what region of the country is in",
+   "country",
+   "the explorer accurately mapped the coasts of and",
+   "when did hurricane sandy hit",
+   "in what city did person i lord of die"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__161605_32392_823060_610794",
+  "step": 2,
+  "main": "what county is the city that shares a border with the state capital of the state where darlington county located in",
+  "original_subquestion": "What city became the state capital of #1 ?",
+  "target": "what city became the state capital of",
+  "candidates": [
+   "shares border with",
+   "located in the administrative territorial entity",
+   "the country of shares a border with"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "4hop1__360072_508773_85832_745702",
+  "step": 3,
+  "main": "who is the child of the italian navigator who sailed for england and explored the eastern coast of the continent francisco bojado s birthplace is located",
+  "original_subquestion": "who was the italian navigator sailing for england that explored the eastern coast of #2",
+  "target": "who was the italian navigator sailing for england that explored the eastern coast of",
+  "candidates": [
+   "child",
+   "country of citizenship",
+   "who explored the main land of",
+   "who began exploration of s loc coast",
+   "besides gpe and where else is loc"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "해안 탐험자는 있으나 국적·후원국·방향 조건 누락"
+ },
+ {
+  "id": "2hop__55129_80460",
+  "step": 2,
+  "main": "what is the current population in 2017 of the country being the defending champions of champions trophy",
+  "original_subquestion": "what is the current population of #1 2017",
+  "target": "what is the current population of 2017",
+  "candidates": [
+   "what is the population of the area",
+   "who is the current prime minister of",
+   "who is the current chief justice of",
+   "what is the current official currency in",
+   "in what city was born"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "인구는 있으나 기준연도 2017 누락"
+ },
+ {
+  "id": "2hop__13574_13498",
+  "step": 2,
+  "main": "how many uefa super cup awards have been received by the team that has won the treble competitions twice",
+  "original_subquestion": "How many UEFA Super Cup awards does #1 have?",
+  "target": "how many org awards does have",
+  "candidates": [
+   "how many natioanl female outdoor track and field championships have been won by",
+   "who was quarterback when they won the superbowl",
+   "country",
+   "when did the win their last super bowl",
+   "chilean footballer who joined from arsenal in 2018"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__103889_86452",
+  "step": 2,
+  "main": "when did burma change its name to the country of origin of zaw win thet that he represented at the 2012 olympics",
+  "original_subquestion": "when did burma change its name to #1",
+  "target": "when did burma change its name to",
+  "candidates": [
+   "country of origin",
+   "when did the torch arrive in",
+   "shares border with",
+   "when did leave the british empire",
+   "the was named for whom"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "2hop__85753_64503",
+  "step": 2,
+  "main": "how deep is the riverwalk in san antonio in the state that still uses electric chair",
+  "original_subquestion": "how deep is the riverwalk in san antonio #1",
+  "target": "how deep is the riverwalk in gpe",
+  "candidates": [
+   "place of birth",
+   "what is the average income in",
+   "she doesn t mind video model",
+   "where are the san juan mountains in",
+   "what is person s ranking in"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__159728_91191_156667",
+  "step": 2,
+  "main": "what was the name of the spouse of the first convert to the most prevalent religion in jordan",
+  "original_subquestion": "who was the first convert to the faith called #1",
+  "target": "who was the first convert to the faith called",
+  "candidates": [
+   "spouse",
+   "what is the most predominant religion in",
+   "what is the abbreviation for number in",
+   "who defeated the last song emperor of",
+   "in the bible who was s father"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__159728_91191_156667",
+  "step": 3,
+  "main": "what was the name of the spouse of the first convert to the most prevalent religion in jordan",
+  "original_subquestion": "What is #2 's spouse's name?",
+  "target": "what is s spouse s name",
+  "candidates": [
+   "spouse",
+   "when did marriage become a sacrament in the church",
+   "country of citizenship",
+   "in what place did die",
+   "located in the administrative territorial entity"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "3hop2__104979_23308_28343",
+  "step": 3,
+  "main": "when did the troops of the country blamed for the stagnation and failure of the tripartite discussion leave the country known for afghan bread",
+  "original_subquestion": "When did the #2 leave #1 ?",
+  "target": "when did the leave",
+  "candidates": [
+   "when did muslim armies invade and",
+   "what effort was the canadian military known for in",
+   "what part of the world is in",
+   "when did the chemical attack in happen 2017",
+   "spouse"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__131820_59747_48534",
+  "step": 2,
+  "main": "who is grant park in the largest city by population in the state where wekl is found named after",
+  "original_subquestion": "what is the largest city in #1 by population",
+  "target": "what is the largest city in by population",
+  "candidates": [
+   "what is the largest city in",
+   "the was named for whom",
+   "what is the name of the large city in southeastern",
+   "who is the mayor of",
+   "what city is s largest metropolitan area as measured by population"
+  ],
+  "equivalent_candidate": 5,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "3hop1__131820_59747_48534",
+  "step": 3,
+  "main": "who is grant park in the largest city by population in the state where wekl is found named after",
+  "original_subquestion": "who is grant park in #2 named after",
+  "target": "who is grant park in named after",
+  "candidates": [
+   "named after",
+   "performer",
+   "based on",
+   "when does it start to snow in",
+   "when was the mgm grand built in"
+  ],
+  "equivalent_candidate": 1,
+  "result": "표현 차이",
+  "note": "같은 관계·방향"
+ },
+ {
+  "id": "3hop2__30152_105895_20999",
+  "step": 3,
+  "main": "what forced the departure from the country responsible for phoe pyonn cho of the people once defied by new coinage",
+  "original_subquestion": "How were the #1 expelled from #2 ?",
+  "target": "how were the expelled from",
+  "candidates": [
+   "how many live in",
+   "in which century did invade gpe",
+   "who was the oldest elected president of",
+   "how many stars are on the flag of",
+   "producer"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__139787_88110_77129",
+  "step": 2,
+  "main": "what was the first os to support hyper v from the company the letters ms stands for in the network that broadcasts buchanan press",
+  "original_subquestion": "what do the letters ms in #1 stand for",
+  "target": "what do the letters ms in stand for",
+  "candidates": [
+   "original broadcaster",
+   "where can you find the show tonight",
+   "where can you find the show org",
+   "what was the final thing shown on the before it was shut down for the war",
+   "what was the original price for a replacement battery from"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ },
+ {
+  "id": "3hop1__139787_88110_77129",
+  "step": 3,
+  "main": "what was the first os to support hyper v from the company the letters ms stands for in the network that broadcasts buchanan press",
+  "original_subquestion": "what was the first os to support #2 hyper-v",
+  "target": "what was the first os to support hyper v",
+  "candidates": [
+   "what effort was the canadian military known for in",
+   "what was the pantheon in used for",
+   "performer",
+   "what channel is in gpe",
+   "located in the administrative territorial entity"
+  ],
+  "equivalent_candidate": null,
+  "result": "관계 누락",
+  "note": "요구한 관계를 나타내는 후보 없음"
+ }
+]

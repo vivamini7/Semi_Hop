@@ -1,0 +1,2929 @@
+[
+  {
+    "id": "2hop__574419_270105",
+    "step": 2,
+    "main": "What is the seat of the county where Van Hook Township is located?",
+    "bridges": [
+      "Mountrail County"
+    ],
+    "relation_proxy": "capital",
+    "gold_idx": 1,
+    "previous": [
+      8
+    ],
+    "gold": 499,
+    "seen": [
+      505
+    ],
+    "pair": "Mountrail County capital",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__693444_220151",
+    "step": 2,
+    "main": "Who is the spouse of Young Man Luther's author?",
+    "bridges": [
+      "Erik Erikson"
+    ],
+    "relation_proxy": "spouse",
+    "gold_idx": 19,
+    "previous": [
+      12
+    ],
+    "gold": 667,
+    "seen": [
+      660
+    ],
+    "pair": "Erik Erikson spouse",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__310456_846599",
+    "step": 2,
+    "main": "Who is the child of the person who followed Tihomir of Serbia?",
+    "bridges": [
+      "Stefan Nemanja"
+    ],
+    "relation_proxy": "child",
+    "gold_idx": 17,
+    "previous": [
+      6
+    ],
+    "gold": 694,
+    "seen": [
+      683
+    ],
+    "pair": "Stefan Nemanja child",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "2hop__274110_413723",
+    "step": 2,
+    "main": "In which district was Ernie Watts born?",
+    "bridges": [
+      "Woolhampton"
+    ],
+    "relation_proxy": "located in the administrative territorial entity",
+    "gold_idx": 18,
+    "previous": [
+      14
+    ],
+    "gold": 929,
+    "seen": [
+      928
+    ],
+    "pair": "Woolhampton located in the administrative territorial entity",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__133241_33564",
+    "step": 2,
+    "main": "In what era was the company known as the manufacturer of Agni-V founded?",
+    "bridges": [
+      "Defence Research and Development Organisation"
+    ],
+    "relation_proxy": "During what era was founded",
+    "gold_idx": 6,
+    "previous": [
+      2
+    ],
+    "gold": 1071,
+    "seen": [
+      1096
+    ],
+    "pair": "Defence Research and Development Organisation During what era was founded",
+    "main_rank20": 0,
+    "pair_rank20": 17
+  },
+  {
+    "id": "2hop__32254_84601",
+    "step": 2,
+    "main": "When did the spacecraft that detected storms on Neptune leave our solar system?",
+    "bridges": [
+      "Voyager 2)"
+    ],
+    "relation_proxy": "when did leave our solar system",
+    "gold_idx": 10,
+    "previous": [
+      8
+    ],
+    "gold": 1158,
+    "seen": [
+      1156
+    ],
+    "pair": "Voyager 2) when did leave our solar system",
+    "main_rank20": 13,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__31585_61048",
+    "step": 2,
+    "main": "Who was the US physicist who directed the project that developed the first atomic bomb at the same place where Feynman worked on Water Boiler?",
+    "bridges": [
+      "Los Alamos"
+    ],
+    "relation_proxy": "united states physicist who directed the project at that developed the first atomic bomb",
+    "gold_idx": 13,
+    "previous": [
+      7
+    ],
+    "gold": 2055,
+    "seen": [
+      2049
+    ],
+    "pair": "Los Alamos united states physicist who directed the project at that developed the first atomic bomb",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__800166_156034",
+    "step": 2,
+    "main": "What is the river where Long Spruce Generating Station is located a tributary of?",
+    "bridges": [
+      "Nelson River"
+    ],
+    "relation_proxy": "What is a tributary of",
+    "gold_idx": 2,
+    "previous": [
+      10
+    ],
+    "gold": 2120,
+    "seen": [
+      2136
+    ],
+    "pair": "Nelson River What is a tributary of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__7046_44085",
+    "step": 2,
+    "main": "What was the old show that was named after a character that Walt Disney created in 1928 called?",
+    "bridges": [
+      "Mickey Mouse"
+    ],
+    "relation_proxy": "what was the old show called",
+    "gold_idx": 6,
+    "previous": [
+      0
+    ],
+    "gold": 2035,
+    "seen": [
+      2532
+    ],
+    "pair": "Mickey Mouse what was the old show called",
+    "main_rank20": 7,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__71034_343058",
+    "step": 2,
+    "main": "Who is the spouse of the person who sang holding out for a hero in shrek 2?",
+    "bridges": [
+      "Jennifer Saunders"
+    ],
+    "relation_proxy": "spouse",
+    "gold_idx": 10,
+    "previous": [
+      17
+    ],
+    "gold": 2731,
+    "seen": [
+      2738
+    ],
+    "pair": "Jennifer Saunders spouse",
+    "main_rank20": 0,
+    "pair_rank20": 3
+  },
+  {
+    "id": "2hop__13986_40169",
+    "step": 2,
+    "main": "What year did the storm hit the fleet of the person that Henry fought a short war with in 1183?",
+    "bridges": [
+      "Richard"
+    ],
+    "relation_proxy": "What year did the storm hit 's fleet",
+    "gold_idx": 10,
+    "previous": [
+      7
+    ],
+    "gold": 2843,
+    "seen": [
+      2936
+    ],
+    "pair": "Richard What year did the storm hit 's fleet",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__611178_131968",
+    "step": 2,
+    "main": "Which is the body of water by the village which borders Long Ditton?",
+    "bridges": [
+      "Thames Ditton"
+    ],
+    "relation_proxy": "Which is the body of water by",
+    "gold_idx": 15,
+    "previous": [
+      13
+    ],
+    "gold": 3249,
+    "seen": [
+      3277
+    ],
+    "pair": "Thames Ditton Which is the body of water by",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__46550_85990",
+    "step": 2,
+    "main": "Who were the leaders of the opposition of the party that controlled the house of representatives in 2002?",
+    "bridges": [
+      "the Republican Party"
+    ],
+    "relation_proxy": "who were the leaders of the opposition",
+    "gold_idx": 4,
+    "previous": [
+      17
+    ],
+    "gold": 3448,
+    "seen": [
+      3483
+    ],
+    "pair": "the Republican Party who were the leaders of the opposition",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__810411_159673",
+    "step": 2,
+    "main": "What other film is the cast member of Now You See Him, Now You Don't a character for?",
+    "bridges": [
+      "Kurt Russell"
+    ],
+    "relation_proxy": "is a character in which film",
+    "gold_idx": 5,
+    "previous": [
+      13
+    ],
+    "gold": 3764,
+    "seen": [
+      3771
+    ],
+    "pair": "Kurt Russell is a character in which film",
+    "main_rank20": 0,
+    "pair_rank20": 5
+  },
+  {
+    "id": "2hop__766973_770570",
+    "step": 2,
+    "main": "What county is Erik Hort's birthplace a part of?",
+    "bridges": [
+      "Montebello"
+    ],
+    "relation_proxy": "located in the administrative territorial entity",
+    "gold_idx": 4,
+    "previous": [
+      19
+    ],
+    "gold": 3826,
+    "seen": [
+      3828
+    ],
+    "pair": "Montebello located in the administrative territorial entity",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__384238_74735",
+    "step": 2,
+    "main": "What song did Paul McCartney write for Sean Lennon's siblings?",
+    "bridges": [
+      "Julian Lennon"
+    ],
+    "relation_proxy": "what song did paul mccartney wrote for",
+    "gold_idx": 3,
+    "previous": [
+      16
+    ],
+    "gold": 4509,
+    "seen": [
+      4519
+    ],
+    "pair": "Julian Lennon what song did paul mccartney wrote for",
+    "main_rank20": 8,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__58939_213732",
+    "step": 2,
+    "main": "Who is the child of Obama's opponent in his first election?",
+    "bridges": [
+      "John McCain"
+    ],
+    "relation_proxy": "child",
+    "gold_idx": 8,
+    "previous": [
+      18
+    ],
+    "gold": 4532,
+    "seen": [
+      2184
+    ],
+    "pair": "John McCain child",
+    "main_rank20": 13,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__559273_152023",
+    "step": 2,
+    "main": "What label was responsible for the performer of Delta Hardware?",
+    "bridges": [
+      "Charlie Musselwhite"
+    ],
+    "relation_proxy": "What label was responsible for",
+    "gold_idx": 16,
+    "previous": [
+      19
+    ],
+    "gold": 4961,
+    "seen": [
+      4962
+    ],
+    "pair": "Charlie Musselwhite What label was responsible for",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__85463_66122",
+    "step": 2,
+    "main": "When did the stalemate happen in the war where UN troops approached the Yalu River?",
+    "bridges": [
+      "During the Korean War"
+    ],
+    "relation_proxy": "when did became a stalemate",
+    "gold_idx": 14,
+    "previous": [
+      9
+    ],
+    "gold": 5639,
+    "seen": [
+      5634
+    ],
+    "pair": "During the Korean War when did became a stalemate",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__123166_47134",
+    "step": 2,
+    "main": "What is the mascot of William J. Ripple's university?",
+    "bridges": [
+      "Oregon State University"
+    ],
+    "relation_proxy": "what is the mascot of",
+    "gold_idx": 5,
+    "previous": [
+      2
+    ],
+    "gold": 5954,
+    "seen": [
+      5951
+    ],
+    "pair": "Oregon State University what is the mascot of",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__149710_108549",
+    "step": 2,
+    "main": "Who is the show Hawkgirl is from by?",
+    "bridges": [
+      "Smallville"
+    ],
+    "relation_proxy": "Who is by",
+    "gold_idx": 4,
+    "previous": [
+      13
+    ],
+    "gold": 6374,
+    "seen": [
+      6461
+    ],
+    "pair": "Smallville Who is by",
+    "main_rank20": 2,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__61664_786853",
+    "step": 2,
+    "main": "Who is the spouse of the voice actor of Batman in The Lego Batman Movie?",
+    "bridges": [
+      "Will Arnett"
+    ],
+    "relation_proxy": "spouse",
+    "gold_idx": 8,
+    "previous": [
+      15
+    ],
+    "gold": 6476,
+    "seen": [
+      6482
+    ],
+    "pair": "Will Arnett spouse",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "2hop__394720_120259",
+    "step": 2,
+    "main": "When was the kingdom that Heptarchy was part of abolished?",
+    "bridges": [
+      "Mercia"
+    ],
+    "relation_proxy": "When was abolished",
+    "gold_idx": 19,
+    "previous": [
+      17
+    ],
+    "gold": 6779,
+    "seen": [
+      6777
+    ],
+    "pair": "Mercia When was abolished",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__859431_18803",
+    "step": 2,
+    "main": "In April 2010, what did the company owned by MV Macoma announce it was in the process of doing?",
+    "bridges": [
+      "Shell"
+    ],
+    "relation_proxy": "announced it was in the process of doing what in April 2010",
+    "gold_idx": 7,
+    "previous": [
+      12
+    ],
+    "gold": 7269,
+    "seen": [
+      7274
+    ],
+    "pair": "Shell announced it was in the process of doing what in April 2010",
+    "main_rank20": 17,
+    "pair_rank20": 3
+  },
+  {
+    "id": "2hop__796221_18803",
+    "step": 2,
+    "main": "What did MV Rapana's owner announce it was the process of doing in April 2010?",
+    "bridges": [
+      "Shell"
+    ],
+    "relation_proxy": "announced it was in the process of doing what in April 2010",
+    "gold_idx": 14,
+    "previous": [
+      8
+    ],
+    "gold": 7269,
+    "seen": [
+      7283
+    ],
+    "pair": "Shell announced it was in the process of doing what in April 2010",
+    "main_rank20": 0,
+    "pair_rank20": 3
+  },
+  {
+    "id": "2hop__307719_121900",
+    "step": 2,
+    "main": "What college did the 2011 Australian Open - Men's Doubles winner go to?",
+    "bridges": [
+      "Mike Bryan"
+    ],
+    "relation_proxy": "What college did go to",
+    "gold_idx": 15,
+    "previous": [
+      5
+    ],
+    "gold": 7339,
+    "seen": [
+      7329
+    ],
+    "pair": "Mike Bryan What college did go to",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__6265_718451",
+    "step": 2,
+    "main": "What field of work did the person who first recognized that hydrogen was a discrete substance work in?",
+    "bridges": [
+      "Henry Cavendish"
+    ],
+    "relation_proxy": "field of work",
+    "gold_idx": 5,
+    "previous": [
+      1
+    ],
+    "gold": 8046,
+    "seen": [
+      8042
+    ],
+    "pair": "Henry Cavendish field of work",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__29606_600504",
+    "step": 2,
+    "main": "What field of work was the person who discovered the mathematical relationship between peaks and curves of light at different temperatures in?",
+    "bridges": [
+      "Wilhelm Wien"
+    ],
+    "relation_proxy": "field of work",
+    "gold_idx": 13,
+    "previous": [
+      14
+    ],
+    "gold": 8108,
+    "seen": [
+      3364
+    ],
+    "pair": "Wilhelm Wien field of work",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__301011_820181",
+    "step": 2,
+    "main": "Which county is the birth place of Keith Sebelius located at?",
+    "bridges": [
+      "Norton"
+    ],
+    "relation_proxy": "located in the administrative territorial entity",
+    "gold_idx": 4,
+    "previous": [
+      16
+    ],
+    "gold": 8213,
+    "seen": [
+      8215
+    ],
+    "pair": "Norton located in the administrative territorial entity",
+    "main_rank20": 14,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__7906_78851",
+    "step": 2,
+    "main": "Which professional sports team would you not see play a home game where Jim Foster came up with the idea for arena football?",
+    "bridges": [
+      "Madison Square Garden"
+    ],
+    "relation_proxy": "which professional sports team would you not see play a home game in",
+    "gold_idx": 6,
+    "previous": [
+      9
+    ],
+    "gold": 8619,
+    "seen": [
+      8635
+    ],
+    "pair": "Madison Square Garden which professional sports team would you not see play a home game in",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__460091_405771",
+    "step": 2,
+    "main": "What taxa is Ommatidae part of?",
+    "bridges": [
+      "Archostemata"
+    ],
+    "relation_proxy": "parent taxon",
+    "gold_idx": 19,
+    "previous": [
+      10
+    ],
+    "gold": 8801,
+    "seen": [
+      8793
+    ],
+    "pair": "Archostemata parent taxon",
+    "main_rank20": 4,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__748615_123956",
+    "step": 2,
+    "main": "On what date did Battle of the birth place of Marzuki Alie end?",
+    "bridges": [
+      "Palembang"
+    ],
+    "relation_proxy": "On what date did Battle of end",
+    "gold_idx": 5,
+    "previous": [
+      10
+    ],
+    "gold": 8949,
+    "seen": [
+      8968
+    ],
+    "pair": "Palembang On what date did Battle of end",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__22885_160040",
+    "step": 2,
+    "main": "Who is the guy defending stuff from the religious scripture that fits into a large, loose definition of legal literature?",
+    "bridges": [
+      "the Bible"
+    ],
+    "relation_proxy": "Who is the guy defending this stuff from the",
+    "gold_idx": 4,
+    "previous": [
+      8
+    ],
+    "gold": 7245,
+    "seen": [
+      9002
+    ],
+    "pair": "the Bible Who is the guy defending this stuff from the",
+    "main_rank20": 0,
+    "pair_rank20": 3
+  },
+  {
+    "id": "2hop__37656_36240",
+    "step": 2,
+    "main": "What specific part of the document that is the highest authority in Protestantism for morals reference Mary?",
+    "bridges": [
+      "the Bible"
+    ],
+    "relation_proxy": "What specific part the does this document reference for Mary",
+    "gold_idx": 6,
+    "previous": [
+      5
+    ],
+    "gold": 7254,
+    "seen": [
+      8980
+    ],
+    "pair": "the Bible What specific part the does this document reference for Mary",
+    "main_rank20": 19,
+    "pair_rank20": 5
+  },
+  {
+    "id": "2hop__135993_160249",
+    "step": 2,
+    "main": "In which years did the war with the person who the Ioannina National Airport is name after occur?",
+    "bridges": [
+      "Pyrrhus"
+    ],
+    "relation_proxy": "In which years did the war with occur",
+    "gold_idx": 13,
+    "previous": [
+      8
+    ],
+    "gold": 9108,
+    "seen": [
+      1477
+    ],
+    "pair": "Pyrrhus In which years did the war with occur",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__59133_512508",
+    "step": 2,
+    "main": "What undertaking included the person who discovered that the number of protons in each element's atoms is unique?",
+    "bridges": [
+      "James Chadwick"
+    ],
+    "relation_proxy": "participant in",
+    "gold_idx": 15,
+    "previous": [
+      4
+    ],
+    "gold": 9518,
+    "seen": [
+      9507
+    ],
+    "pair": "James Chadwick participant in",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__403580_37168",
+    "step": 2,
+    "main": "According to QS World University Rankings, what is the ranking of the place that employed Said Ashour?",
+    "bridges": [
+      "Cairo University"
+    ],
+    "relation_proxy": "According to QS World University Rankings where does rank",
+    "gold_idx": 12,
+    "previous": [
+      15
+    ],
+    "gold": 9557,
+    "seen": [
+      9616
+    ],
+    "pair": "Cairo University According to QS World University Rankings where does rank",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__462179_643013",
+    "step": 2,
+    "main": "What shares a border with the administrative territorial entity Radwanice, Polkowice County is located in?",
+    "bridges": [
+      "Gmina Radwanice"
+    ],
+    "relation_proxy": "shares border with",
+    "gold_idx": 12,
+    "previous": [
+      11
+    ],
+    "gold": 9663,
+    "seen": [
+      9662
+    ],
+    "pair": "Gmina Radwanice shares border with",
+    "main_rank20": 17,
+    "pair_rank20": 0
+  },
+  {
+    "id": "2hop__226204_69048",
+    "step": 2,
+    "main": "Who is the chief judge of Friday Osanebi's birthplace?",
+    "bridges": [
+      "Delta State"
+    ],
+    "relation_proxy": "who is the chief judge of",
+    "gold_idx": 19,
+    "previous": [
+      18
+    ],
+    "gold": 9726,
+    "seen": [
+      9741
+    ],
+    "pair": "Delta State who is the chief judge of",
+    "main_rank20": 1,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__159903_419949",
+    "step": 2,
+    "main": "What is the capital of the country it is about?",
+    "bridges": [
+      "South Yemen"
+    ],
+    "relation_proxy": "capital",
+    "gold_idx": 6,
+    "previous": [
+      13
+    ],
+    "gold": 10238,
+    "seen": [
+      10197
+    ],
+    "pair": "South Yemen capital",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "2hop__80546_75184",
+    "step": 2,
+    "main": "Who played the girlfriend of the actor who played Marlene McFly in Back to the Future?",
+    "bridges": [
+      "Michael J. Fox"
+    ],
+    "relation_proxy": "who played girlfriend in back to the future",
+    "gold_idx": 16,
+    "previous": [
+      11
+    ],
+    "gold": 10493,
+    "seen": [
+      10539
+    ],
+    "pair": "Michael J. Fox who played girlfriend in back to the future",
+    "main_rank20": 16,
+    "pair_rank20": 4
+  },
+  {
+    "id": "2hop__35137_22899",
+    "step": 2,
+    "main": "What age did the writer of The Canon of Medicine learn the entire quran?",
+    "bridges": [
+      "Avicenna"
+    ],
+    "relation_proxy": "By what age had learned the entire Quran",
+    "gold_idx": 0,
+    "previous": [
+      12
+    ],
+    "gold": 6877,
+    "seen": [
+      10772
+    ],
+    "pair": "Avicenna By what age had learned the entire Quran",
+    "main_rank20": 11,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__35137_22940",
+    "step": 2,
+    "main": "What is the Book of Healing by the writer of The Canon of Medicine referred to in Arabic?",
+    "bridges": [
+      "Avicenna"
+    ],
+    "relation_proxy": "What is 's Book of Healing referred to in Arabic",
+    "gold_idx": 7,
+    "previous": [
+      12
+    ],
+    "gold": 10913,
+    "seen": [
+      10772
+    ],
+    "pair": "Avicenna What is 's Book of Healing referred to in Arabic",
+    "main_rank20": 12,
+    "pair_rank20": 2
+  },
+  {
+    "id": "2hop__242045_2684",
+    "step": 2,
+    "main": "What law was passed by Maria Shriver's husband?",
+    "bridges": [
+      "Arnold Schwarzenegger"
+    ],
+    "relation_proxy": "What was the name of the law passed by",
+    "gold_idx": 6,
+    "previous": [
+      12
+    ],
+    "gold": 10984,
+    "seen": [
+      11145
+    ],
+    "pair": "Arnold Schwarzenegger What was the name of the law passed by",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__412633_15781",
+    "step": 2,
+    "main": "Who, along with the author of An Essay on the History of Civil Society, criticized the idea of social contract theorists?",
+    "bridges": [
+      "Adam Ferguson"
+    ],
+    "relation_proxy": "Who, along with , criticized the idea of social contract theorists",
+    "gold_idx": 3,
+    "previous": [
+      14
+    ],
+    "gold": 11195,
+    "seen": [
+      11205
+    ],
+    "pair": "Adam Ferguson Who, along with , criticized the idea of social contract theorists",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__84937_148696",
+    "step": 2,
+    "main": "What is the position of the person impeached in England for acts committed as governor general of India?",
+    "bridges": [
+      "Warren Hastings"
+    ],
+    "relation_proxy": "What is the position of",
+    "gold_idx": 8,
+    "previous": [
+      3
+    ],
+    "gold": 12069,
+    "seen": [
+      12059
+    ],
+    "pair": "Warren Hastings What is the position of",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__729651_631003",
+    "step": 2,
+    "main": "Who is Frances Freeling Broderip's sibling?",
+    "bridges": [
+      "Thomas Hood"
+    ],
+    "relation_proxy": "child",
+    "gold_idx": 13,
+    "previous": [
+      8
+    ],
+    "gold": 12165,
+    "seen": [
+      12162
+    ],
+    "pair": "Thomas Hood child",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__725233_150107",
+    "step": 2,
+    "main": "Who published Communications of the publisher of the Mobile Computing and Communications Review?",
+    "bridges": [
+      "ACM"
+    ],
+    "relation_proxy": "Who published Communications of the",
+    "gold_idx": 19,
+    "previous": [
+      8
+    ],
+    "gold": 12220,
+    "seen": [
+      12209
+    ],
+    "pair": "ACM Who published Communications of the",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__5658_25002",
+    "step": 2,
+    "main": "How long did the pact last between Kravchuk and the person who signed the decree suspending the Communist Party of the Russian SFSR?",
+    "bridges": [
+      "Yeltsin"
+    ],
+    "relation_proxy": "How long lasting was the pact between Kravchuk and",
+    "gold_idx": 14,
+    "previous": [
+      18
+    ],
+    "gold": 12569,
+    "seen": [
+      12572
+    ],
+    "pair": "Yeltsin How long lasting was the pact between Kravchuk and",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__502473_634689",
+    "step": 2,
+    "main": "Mehmet Hayri Tarhan's birthplace is the capital of what municipality?",
+    "bridges": [
+      "Malko Tarnovo"
+    ],
+    "relation_proxy": "capital of",
+    "gold_idx": 14,
+    "previous": [
+      12
+    ],
+    "gold": 12583,
+    "seen": [
+      12582
+    ],
+    "pair": "Malko Tarnovo capital of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__152229_604644",
+    "step": 2,
+    "main": "What was the record label of the record label of So Insane?",
+    "bridges": [
+      "Smash Mouth"
+    ],
+    "relation_proxy": "record label",
+    "gold_idx": 5,
+    "previous": [
+      16
+    ],
+    "gold": 12627,
+    "seen": [
+      12631
+    ],
+    "pair": "Smash Mouth record label",
+    "main_rank20": 0,
+    "pair_rank20": 5
+  },
+  {
+    "id": "2hop__65576_80026",
+    "step": 2,
+    "main": "Who played the spoilt character in Charlie and the Chocolate Factory?",
+    "bridges": [
+      "Veruca Salt"
+    ],
+    "relation_proxy": "who played in willy wonka and the chocolate factory",
+    "gold_idx": 10,
+    "previous": [
+      11
+    ],
+    "gold": 12887,
+    "seen": [
+      12888
+    ],
+    "pair": "Veruca Salt who played in willy wonka and the chocolate factory",
+    "main_rank20": 15,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__207597_73244",
+    "step": 2,
+    "main": "Where is the origin of the Caledon River?",
+    "bridges": [
+      "Orange River"
+    ],
+    "relation_proxy": "where is the origin of",
+    "gold_idx": 7,
+    "previous": [
+      3
+    ],
+    "gold": 12994,
+    "seen": [
+      13071
+    ],
+    "pair": "Orange River where is the origin of",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__713299_55227",
+    "step": 2,
+    "main": "Who plays the wife of a Here Comes the Boom cast member in the movie Grown Ups?",
+    "bridges": [
+      "Kevin James"
+    ],
+    "relation_proxy": "who plays wife in the movie grown ups",
+    "gold_idx": 1,
+    "previous": [
+      3
+    ],
+    "gold": 13121,
+    "seen": [
+      13123
+    ],
+    "pair": "Kevin James who plays wife in the movie grown ups",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__247353_55227",
+    "step": 2,
+    "main": "Who plays the wife of Here Comes the Boom's screenwriter in Grown Ups?",
+    "bridges": [
+      "Kevin James"
+    ],
+    "relation_proxy": "who plays wife in the movie grown ups",
+    "gold_idx": 17,
+    "previous": [
+      6
+    ],
+    "gold": 13121,
+    "seen": [
+      13123
+    ],
+    "pair": "Kevin James who plays wife in the movie grown ups",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__481809_184805",
+    "step": 2,
+    "main": "Who is the child of the horse who also fathered Tompion?",
+    "bridges": [
+      "Tom Fool"
+    ],
+    "relation_proxy": "child",
+    "gold_idx": 10,
+    "previous": [
+      11
+    ],
+    "gold": 14247,
+    "seen": [
+      14248
+    ],
+    "pair": "Tom Fool child",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "3hop1__406043_831637_91775",
+    "step": 2,
+    "main": "What does seal stand for in the seals of the service operating list of destroyer classes of the operator of USS Peril?",
+    "bridges": [
+      "United States Navy"
+    ],
+    "relation_proxy": "list of destroyer classes of operator",
+    "gold_idx": 15,
+    "previous": [
+      7
+    ],
+    "gold": 14780,
+    "seen": [
+      14837
+    ],
+    "pair": "United States Navy list of destroyer classes of operator",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__406043_831637_91775",
+    "step": 3,
+    "main": "What does seal stand for in the seals of the service operating list of destroyer classes of the operator of USS Peril?",
+    "bridges": [
+      "U.S. Navy"
+    ],
+    "relation_proxy": "what does seal stand for in seals",
+    "gold_idx": 17,
+    "previous": [
+      7,
+      15
+    ],
+    "gold": 14782,
+    "seen": [
+      14837,
+      14780
+    ],
+    "pair": "U.S. Navy what does seal stand for in seals",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__210639_147339_51423",
+    "step": 2,
+    "main": "What is the name of the castle in the city where the creator of Scene in the Northwest: Portrait of John Henry Lefroy died?",
+    "bridges": [
+      "Paul Kane"
+    ],
+    "relation_proxy": "Where did live when he died",
+    "gold_idx": 0,
+    "previous": [
+      17
+    ],
+    "gold": 15012,
+    "seen": [
+      15027
+    ],
+    "pair": "Paul Kane Where did live when he died",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__210639_147339_51423",
+    "step": 3,
+    "main": "What is the name of the castle in the city where the creator of Scene in the Northwest: Portrait of John Henry Lefroy died?",
+    "bridges": [
+      "Toronto"
+    ],
+    "relation_proxy": "what is the name of the castle in",
+    "gold_idx": 7,
+    "previous": [
+      17,
+      0
+    ],
+    "gold": 15018,
+    "seen": [
+      15027,
+      15012
+    ],
+    "pair": "Toronto what is the name of the castle in",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "3hop1__458916_651917_47686",
+    "step": 2,
+    "main": "Where do greyhound buses leave from in the birthplace of Spirit If...'s performer?",
+    "bridges": [
+      "Kevin Drew"
+    ],
+    "relation_proxy": "place of birth",
+    "gold_idx": 19,
+    "previous": [
+      14
+    ],
+    "gold": 15195,
+    "seen": [
+      15191
+    ],
+    "pair": "Kevin Drew place of birth",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__458916_651917_47686",
+    "step": 3,
+    "main": "Where do greyhound buses leave from in the birthplace of Spirit If...'s performer?",
+    "bridges": [
+      "Toronto"
+    ],
+    "relation_proxy": "where do greyhound buses leave from in",
+    "gold_idx": 0,
+    "previous": [
+      14,
+      19
+    ],
+    "gold": 13425,
+    "seen": [
+      15191,
+      15195
+    ],
+    "pair": "Toronto where do greyhound buses leave from in",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__132957_295815_40768",
+    "step": 3,
+    "main": "When did the maker of the Acura Legend, the manufacturer of Toyopet Master, and Nissan open US assembly plants?",
+    "bridges": [
+      "Honda",
+      "Toyota"
+    ],
+    "relation_proxy": "When did , and Nissan open US assembly plants",
+    "gold_idx": 4,
+    "previous": [
+      11,
+      14
+    ],
+    "gold": 7980,
+    "seen": [
+      15483,
+      15501
+    ],
+    "pair": "Honda Toyota When did , and Nissan open US assembly plants",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "3hop1__652852_2053_52946",
+    "step": 2,
+    "main": "When is Celebrity Big Brother coming to the network that, along with ABC and the distributor of The Cube, is one of the the major broadcasters based in New York?",
+    "bridges": [
+      "NBC"
+    ],
+    "relation_proxy": "Along with ABC and , what other major broadcaster is based in New York",
+    "gold_idx": 10,
+    "previous": [
+      12
+    ],
+    "gold": 15623,
+    "seen": [
+      15668
+    ],
+    "pair": "NBC Along with ABC and , what other major broadcaster is based in New York",
+    "main_rank20": 10,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__652852_2053_52946",
+    "step": 3,
+    "main": "When is Celebrity Big Brother coming to the network that, along with ABC and the distributor of The Cube, is one of the the major broadcasters based in New York?",
+    "bridges": [
+      "CBS"
+    ],
+    "relation_proxy": "when is celebrity big brother coming to",
+    "gold_idx": 16,
+    "previous": [
+      12,
+      10
+    ],
+    "gold": 15631,
+    "seen": [
+      15668,
+      15623
+    ],
+    "pair": "CBS when is celebrity big brother coming to",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__655849_223623_162182",
+    "step": 3,
+    "main": "In what region of the country containing A Lưới is the birthplace of John Phan located?",
+    "bridges": [
+      "Vietnam",
+      "Da Nang"
+    ],
+    "relation_proxy": "In what region of is located",
+    "gold_idx": 19,
+    "previous": [
+      4,
+      8
+    ],
+    "gold": 15495,
+    "seen": [
+      15660,
+      15513
+    ],
+    "pair": "Vietnam Da Nang In what region of is located",
+    "main_rank20": 0,
+    "pair_rank20": 3
+  },
+  {
+    "id": "3hop1__751782_2053_5289",
+    "step": 2,
+    "main": "What UK label was bought by the broadcast company that, along with ABC and the original network of Undercovers, is one of the major broadcasters based in New York?",
+    "bridges": [
+      "NBC"
+    ],
+    "relation_proxy": "Along with ABC and , what other major broadcaster is based in New York",
+    "gold_idx": 1,
+    "previous": [
+      17
+    ],
+    "gold": 15623,
+    "seen": [
+      15661
+    ],
+    "pair": "NBC Along with ABC and , what other major broadcaster is based in New York",
+    "main_rank20": 5,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__751782_2053_5289",
+    "step": 3,
+    "main": "What UK label was bought by the broadcast company that, along with ABC and the original network of Undercovers, is one of the major broadcasters based in New York?",
+    "bridges": [
+      "CBS"
+    ],
+    "relation_proxy": "What lable was bought by in the UK",
+    "gold_idx": 10,
+    "previous": [
+      17,
+      1
+    ],
+    "gold": 15640,
+    "seen": [
+      15661,
+      15623
+    ],
+    "pair": "CBS What lable was bought by in the UK",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__152880_131926_90707",
+    "step": 2,
+    "main": "Where does the body of water by the city Astronautalis is from and the Ohio River meet?",
+    "bridges": [
+      "Minneapolis"
+    ],
+    "relation_proxy": "Which is the body of water by",
+    "gold_idx": 9,
+    "previous": [
+      1
+    ],
+    "gold": 15828,
+    "seen": [
+      15896
+    ],
+    "pair": "Minneapolis Which is the body of water by",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__152880_131926_90707",
+    "step": 3,
+    "main": "Where does the body of water by the city Astronautalis is from and the Ohio River meet?",
+    "bridges": [
+      "Mississippi River"
+    ],
+    "relation_proxy": "where does and ohio river meet",
+    "gold_idx": 10,
+    "previous": [
+      1,
+      9
+    ],
+    "gold": 15839,
+    "seen": [
+      15896,
+      15828
+    ],
+    "pair": "Mississippi River where does and ohio river meet",
+    "main_rank20": 4,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__91678_90098_10557",
+    "step": 3,
+    "main": "What was the form of the language that the last name Sylvester comes from, used in the era of the first Holy Roman Emperor, later known as?",
+    "bridges": [
+      "from the Latin",
+      "Charlemagne"
+    ],
+    "relation_proxy": "What was the of 's era later known as",
+    "gold_idx": 16,
+    "previous": [
+      8,
+      6
+    ],
+    "gold": 9006,
+    "seen": [
+      15941,
+      15953
+    ],
+    "pair": "from the Latin Charlemagne What was the of 's era later known as",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "3hop2__326964_7721_7713",
+    "step": 3,
+    "main": "How long had the city at the center of East Asia during the North-South division been the capitol city of Yaxing Coach's headquarters location?",
+    "bridges": [
+      "Nanjing",
+      "Yangzhou"
+    ],
+    "relation_proxy": "How long had been the capital city of",
+    "gold_idx": 6,
+    "previous": [
+      16,
+      9
+    ],
+    "gold": 5905,
+    "seen": [
+      16434,
+      16583
+    ],
+    "pair": "Nanjing Yangzhou How long had been the capital city of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__312146_720914_27537",
+    "step": 2,
+    "main": "Why did Roncali leave the city where the creator of Vanity died?",
+    "bridges": [
+      "Titian"
+    ],
+    "relation_proxy": "place of death",
+    "gold_idx": 19,
+    "previous": [
+      15
+    ],
+    "gold": 16150,
+    "seen": [
+      16525
+    ],
+    "pair": "Titian place of death",
+    "main_rank20": 3,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__312146_720914_27537",
+    "step": 3,
+    "main": "Why did Roncali leave the city where the creator of Vanity died?",
+    "bridges": [
+      "Venice"
+    ],
+    "relation_proxy": "Why did Roncalli leave",
+    "gold_idx": 14,
+    "previous": [
+      15,
+      19
+    ],
+    "gold": 16234,
+    "seen": [
+      16525,
+      16150
+    ],
+    "pair": "Venice Why did Roncalli leave",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__796649_720914_27537",
+    "step": 2,
+    "main": "Why did Roncalli leave the city where the creator of Flora died?",
+    "bridges": [
+      "Titian"
+    ],
+    "relation_proxy": "place of death",
+    "gold_idx": 5,
+    "previous": [
+      13
+    ],
+    "gold": 16150,
+    "seen": [
+      16472
+    ],
+    "pair": "Titian place of death",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__796649_720914_27537",
+    "step": 3,
+    "main": "Why did Roncalli leave the city where the creator of Flora died?",
+    "bridges": [
+      "Venice"
+    ],
+    "relation_proxy": "Why did Roncalli leave",
+    "gold_idx": 4,
+    "previous": [
+      13,
+      5
+    ],
+    "gold": 16234,
+    "seen": [
+      16472,
+      16150
+    ],
+    "pair": "Venice Why did Roncalli leave",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__326964_789654_7713",
+    "step": 3,
+    "main": "How long had Mao Yushi's birthplace been the capitol city of Yaxing Coach's headquarters location?",
+    "bridges": [
+      "Nanjing",
+      "Yangzhou"
+    ],
+    "relation_proxy": "How long had been the capital city of",
+    "gold_idx": 4,
+    "previous": [
+      9,
+      19
+    ],
+    "gold": 5905,
+    "seen": [
+      16434,
+      16688
+    ],
+    "pair": "Nanjing Yangzhou How long had been the capital city of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__326964_573858_7713",
+    "step": 3,
+    "main": "How long had China Sunergy's headquarters location been the capitol city of Yaxing Coach's headquarters location?",
+    "bridges": [
+      "Nanjing",
+      "Yangzhou"
+    ],
+    "relation_proxy": "How long had been the capital city of",
+    "gold_idx": 17,
+    "previous": [
+      12,
+      16
+    ],
+    "gold": 5905,
+    "seen": [
+      16434,
+      16750
+    ],
+    "pair": "Nanjing Yangzhou How long had been the capital city of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__462960_160545_34754",
+    "step": 2,
+    "main": "What does the US believe caused the country of the birthplace of Pao Sarasin to help Japan?",
+    "bridges": [
+      "Bangkok"
+    ],
+    "relation_proxy": "Where is located",
+    "gold_idx": 3,
+    "previous": [
+      14
+    ],
+    "gold": 561,
+    "seen": [
+      16778
+    ],
+    "pair": "Bangkok Where is located",
+    "main_rank20": 0,
+    "pair_rank20": 3
+  },
+  {
+    "id": "3hop1__462960_160545_34754",
+    "step": 3,
+    "main": "What does the US believe caused the country of the birthplace of Pao Sarasin to help Japan?",
+    "bridges": [
+      "Thailand"
+    ],
+    "relation_proxy": "What does the U.S. believe caused to help Japan",
+    "gold_idx": 2,
+    "previous": [
+      14,
+      3
+    ],
+    "gold": 15808,
+    "seen": [
+      16778,
+      561
+    ],
+    "pair": "Thailand What does the U.S. believe caused to help Japan",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__604991_339990_54675",
+    "step": 2,
+    "main": "What mountain can you see from Portland in the state where Frozen Run's county is located?",
+    "bridges": [
+      "Columbia County"
+    ],
+    "relation_proxy": "located in the administrative territorial entity",
+    "gold_idx": 7,
+    "previous": [
+      19
+    ],
+    "gold": 16813,
+    "seen": [
+      6307
+    ],
+    "pair": "Columbia County located in the administrative territorial entity",
+    "main_rank20": 0,
+    "pair_rank20": 8
+  },
+  {
+    "id": "3hop1__604991_339990_54675",
+    "step": 3,
+    "main": "What mountain can you see from Portland in the state where Frozen Run's county is located?",
+    "bridges": [
+      "Oregon"
+    ],
+    "relation_proxy": "what mountain can you see from portland",
+    "gold_idx": 17,
+    "previous": [
+      19,
+      7
+    ],
+    "gold": 16811,
+    "seen": [
+      6307,
+      16813
+    ],
+    "pair": "Oregon what mountain can you see from portland",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__127483_19639_10557",
+    "step": 3,
+    "main": "What was the language Auctor comes from during the era of the king who united the tribes in the 9th century later known as?",
+    "bridges": [
+      "Latin",
+      "Charlemagne"
+    ],
+    "relation_proxy": "What was the of 's era later known as",
+    "gold_idx": 11,
+    "previous": [
+      0,
+      13
+    ],
+    "gold": 9006,
+    "seen": [
+      8796,
+      10255
+    ],
+    "pair": "Latin Charlemagne What was the of 's era later known as",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__809962_89048_66294",
+    "step": 3,
+    "main": "Who played the man named identically to the singer of Is She Really Going Out With Him in the movie about the composer of Speechless?",
+    "bridges": [
+      "Joe Jackson",
+      "Michael Jackson"
+    ],
+    "relation_proxy": "who played in the movie",
+    "gold_idx": 0,
+    "previous": [
+      4,
+      6
+    ],
+    "gold": 16900,
+    "seen": [
+      16926,
+      16904
+    ],
+    "pair": "Joe Jackson Michael Jackson who played in the movie",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__765388_42197_18397",
+    "step": 2,
+    "main": "Where did the arguer that Vadim Spiridonov's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+    "bridges": [
+      "USSR"
+    ],
+    "relation_proxy": "Who argued that the had itself become an imperialist power",
+    "gold_idx": 5,
+    "previous": [
+      16
+    ],
+    "gold": 16980,
+    "seen": [
+      17007
+    ],
+    "pair": "USSR Who argued that the had itself become an imperialist power",
+    "main_rank20": 2,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__765388_42197_18397",
+    "step": 3,
+    "main": "Where did the arguer that Vadim Spiridonov's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+    "bridges": [
+      "Mao Zedong"
+    ],
+    "relation_proxy": "Where did declare that he would intervene in the Korean conflict",
+    "gold_idx": 18,
+    "previous": [
+      16,
+      5
+    ],
+    "gold": 16975,
+    "seen": [
+      17007,
+      16980
+    ],
+    "pair": "Mao Zedong Where did declare that he would intervene in the Korean conflict",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__373866_5189_63702",
+    "step": 2,
+    "main": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+    "bridges": [
+      "Warsaw Pact"
+    ],
+    "relation_proxy": "Which nation was in effective control of both political and military functions of",
+    "gold_idx": 13,
+    "previous": [
+      14
+    ],
+    "gold": 2340,
+    "seen": [
+      17058
+    ],
+    "pair": "Warsaw Pact Which nation was in effective control of both political and military functions of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__373866_5189_63702",
+    "step": 3,
+    "main": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+    "bridges": [
+      "the USSR"
+    ],
+    "relation_proxy": "when did the us and become allies",
+    "gold_idx": 12,
+    "previous": [
+      14,
+      13
+    ],
+    "gold": 17057,
+    "seen": [
+      17058,
+      2340
+    ],
+    "pair": "the USSR when did the us and become allies",
+    "main_rank20": 1,
+    "pair_rank20": 2
+  },
+  {
+    "id": "3hop1__73796_87694_124169",
+    "step": 2,
+    "main": "When did the Governorship end of the city that contains the basilica named after the saint who was the apostle that was crucified upside down?",
+    "bridges": [
+      "Peter"
+    ],
+    "relation_proxy": "st. ’s basilica the head of the catholic religion is located in",
+    "gold_idx": 9,
+    "previous": [
+      15
+    ],
+    "gold": 17077,
+    "seen": [
+      17129
+    ],
+    "pair": "Peter st. ’s basilica the head of the catholic religion is located in",
+    "main_rank20": 2,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__73796_87694_124169",
+    "step": 3,
+    "main": "When did the Governorship end of the city that contains the basilica named after the saint who was the apostle that was crucified upside down?",
+    "bridges": [
+      "Vatican City"
+    ],
+    "relation_proxy": "On what date did Governor of end",
+    "gold_idx": 1,
+    "previous": [
+      15,
+      9
+    ],
+    "gold": 17091,
+    "seen": [
+      17129,
+      17077
+    ],
+    "pair": "Vatican City On what date did Governor of end",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__860115_798482_131926_89261",
+    "step": 2,
+    "main": "Where does the river by the city sharing a border with Elizabeth Berg's birthplace empty into the Gulf of Mexico?",
+    "bridges": [
+      "Saint Paul"
+    ],
+    "relation_proxy": "shares border with",
+    "gold_idx": 18,
+    "previous": [
+      1
+    ],
+    "gold": 17354,
+    "seen": [
+      17357
+    ],
+    "pair": "Saint Paul shares border with",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "4hop1__860115_798482_131926_89261",
+    "step": 3,
+    "main": "Where does the river by the city sharing a border with Elizabeth Berg's birthplace empty into the Gulf of Mexico?",
+    "bridges": [
+      "Minneapolis"
+    ],
+    "relation_proxy": "Which is the body of water by",
+    "gold_idx": 14,
+    "previous": [
+      1,
+      18
+    ],
+    "gold": 15828,
+    "seen": [
+      17357,
+      17354
+    ],
+    "pair": "Minneapolis Which is the body of water by",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__860115_798482_131926_89261",
+    "step": 4,
+    "main": "Where does the river by the city sharing a border with Elizabeth Berg's birthplace empty into the Gulf of Mexico?",
+    "bridges": [
+      "Mississippi River"
+    ],
+    "relation_proxy": "where does empty into the gulf of mexico",
+    "gold_idx": 10,
+    "previous": [
+      1,
+      18,
+      14
+    ],
+    "gold": 15860,
+    "seen": [
+      17357,
+      17354,
+      15828
+    ],
+    "pair": "Mississippi River where does empty into the gulf of mexico",
+    "main_rank20": 7,
+    "pair_rank20": 2
+  },
+  {
+    "id": "4hop2__161324_14670_8987_8529",
+    "step": 3,
+    "main": "A country's military branch, the equivalent of which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country occupied by the Nazi's. When was the word \"Slavs\" used in the national anthem of the unprepared country?",
+    "bridges": [
+      "the Army",
+      "Czechoslovakia"
+    ],
+    "relation_proxy": "What was unprepared for the invasion of",
+    "gold_idx": 0,
+    "previous": [
+      8,
+      12
+    ],
+    "gold": 17399,
+    "seen": [
+      17400,
+      17404
+    ],
+    "pair": "the Army Czechoslovakia What was unprepared for the invasion of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop2__161324_14670_8987_8529",
+    "step": 4,
+    "main": "A country's military branch, the equivalent of which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country occupied by the Nazi's. When was the word \"Slavs\" used in the national anthem of the unprepared country?",
+    "bridges": [
+      "Yugoslavia"
+    ],
+    "relation_proxy": "When was the word \"Slavs\" used in the national anthem of",
+    "gold_idx": 10,
+    "previous": [
+      8,
+      12,
+      0
+    ],
+    "gold": 17428,
+    "seen": [
+      17400,
+      17404,
+      17399
+    ],
+    "pair": "Yugoslavia When was the word \"Slavs\" used in the national anthem of",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop2__567956_14670_8987_8529",
+    "step": 3,
+    "main": "Normalization occurred in Country A that invaded Country B because the military branch that Air Defense Artillery is part of was unprepared. when was the word \"Slavs\" used in the national anthem of Country B?",
+    "bridges": [
+      "the Army",
+      "Czechoslovakia"
+    ],
+    "relation_proxy": "What was unprepared for the invasion of",
+    "gold_idx": 5,
+    "previous": [
+      7,
+      15
+    ],
+    "gold": 17399,
+    "seen": [
+      17438,
+      17404
+    ],
+    "pair": "the Army Czechoslovakia What was unprepared for the invasion of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop2__567956_14670_8987_8529",
+    "step": 4,
+    "main": "Normalization occurred in Country A that invaded Country B because the military branch that Air Defense Artillery is part of was unprepared. when was the word \"Slavs\" used in the national anthem of Country B?",
+    "bridges": [
+      "Yugoslavia"
+    ],
+    "relation_proxy": "When was the word \"Slavs\" used in the national anthem of",
+    "gold_idx": 3,
+    "previous": [
+      7,
+      15,
+      5
+    ],
+    "gold": 17428,
+    "seen": [
+      17438,
+      17404,
+      17399
+    ],
+    "pair": "Yugoslavia When was the word \"Slavs\" used in the national anthem of",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__668178_378185_282674_759393",
+    "step": 2,
+    "main": "What is the capital of the county that shares a border with the county where Don Werner was born?",
+    "bridges": [
+      "Appleton"
+    ],
+    "relation_proxy": "located in the administrative territorial entity",
+    "gold_idx": 7,
+    "previous": [
+      0
+    ],
+    "gold": 17567,
+    "seen": [
+      17609
+    ],
+    "pair": "Appleton located in the administrative territorial entity",
+    "main_rank20": 0,
+    "pair_rank20": 4
+  },
+  {
+    "id": "4hop1__668178_378185_282674_759393",
+    "step": 3,
+    "main": "What is the capital of the county that shares a border with the county where Don Werner was born?",
+    "bridges": [
+      "Outagamie County"
+    ],
+    "relation_proxy": "shares border with",
+    "gold_idx": 14,
+    "previous": [
+      0,
+      7
+    ],
+    "gold": 17577,
+    "seen": [
+      17609,
+      17567
+    ],
+    "pair": "Outagamie County shares border with",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "4hop1__668178_378185_282674_759393",
+    "step": 4,
+    "main": "What is the capital of the county that shares a border with the county where Don Werner was born?",
+    "bridges": [
+      "Brown County"
+    ],
+    "relation_proxy": "capital",
+    "gold_idx": 17,
+    "previous": [
+      0,
+      7,
+      14
+    ],
+    "gold": 17572,
+    "seen": [
+      17609,
+      17567,
+      17577
+    ],
+    "pair": "Brown County capital",
+    "main_rank20": 0,
+    "pair_rank20": 14
+  },
+  {
+    "id": "4hop1__199881_765799_282674_759393",
+    "step": 2,
+    "main": "What is the seat of the county sharing a border with the county where Miller Electric is headquartered?",
+    "bridges": [
+      "Appleton"
+    ],
+    "relation_proxy": "capital of",
+    "gold_idx": 14,
+    "previous": [
+      7
+    ],
+    "gold": 17567,
+    "seen": [
+      17622
+    ],
+    "pair": "Appleton capital of",
+    "main_rank20": 0,
+    "pair_rank20": 4
+  },
+  {
+    "id": "4hop1__199881_765799_282674_759393",
+    "step": 3,
+    "main": "What is the seat of the county sharing a border with the county where Miller Electric is headquartered?",
+    "bridges": [
+      "Outagamie County"
+    ],
+    "relation_proxy": "shares border with",
+    "gold_idx": 0,
+    "previous": [
+      7,
+      14
+    ],
+    "gold": 17577,
+    "seen": [
+      17622,
+      17567
+    ],
+    "pair": "Outagamie County shares border with",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "4hop1__199881_765799_282674_759393",
+    "step": 4,
+    "main": "What is the seat of the county sharing a border with the county where Miller Electric is headquartered?",
+    "bridges": [
+      "Brown County"
+    ],
+    "relation_proxy": "capital",
+    "gold_idx": 15,
+    "previous": [
+      7,
+      14,
+      0
+    ],
+    "gold": 17572,
+    "seen": [
+      17622,
+      17567,
+      17577
+    ],
+    "pair": "Brown County capital",
+    "main_rank20": 0,
+    "pair_rank20": 14
+  },
+  {
+    "id": "4hop1__159467_725495_49925_349426",
+    "step": 2,
+    "main": "Who married the man who wanted to reform the institution behind the denomination constituting 12.6% of Christians in New Zealand?",
+    "bridges": [
+      "Roman Catholicism"
+    ],
+    "relation_proxy": "in Lesotho part of",
+    "gold_idx": 2,
+    "previous": [
+      13
+    ],
+    "gold": 17811,
+    "seen": [
+      17818
+    ],
+    "pair": "Roman Catholicism in Lesotho part of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__159467_725495_49925_349426",
+    "step": 3,
+    "main": "Who married the man who wanted to reform the institution behind the denomination constituting 12.6% of Christians in New Zealand?",
+    "bridges": [
+      "Catholic Church"
+    ],
+    "relation_proxy": "who wanted to reform and address",
+    "gold_idx": 17,
+    "previous": [
+      13,
+      2
+    ],
+    "gold": 17780,
+    "seen": [
+      17818,
+      17811
+    ],
+    "pair": "Catholic Church who wanted to reform and address",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__159467_725495_49925_349426",
+    "step": 4,
+    "main": "Who married the man who wanted to reform the institution behind the denomination constituting 12.6% of Christians in New Zealand?",
+    "bridges": [
+      "Martin Luther"
+    ],
+    "relation_proxy": "spouse",
+    "gold_idx": 9,
+    "previous": [
+      13,
+      2,
+      17
+    ],
+    "gold": 17815,
+    "seen": [
+      17818,
+      17811,
+      17780
+    ],
+    "pair": "Martin Luther spouse",
+    "main_rank20": 1,
+    "pair_rank20": 2
+  },
+  {
+    "id": "4hop1__31050_725495_49925_267352",
+    "step": 2,
+    "main": "What movement did the person who wanted to reform and address the church that the general population converted to lead?",
+    "bridges": [
+      "Roman Catholicism"
+    ],
+    "relation_proxy": "in Lesotho part of",
+    "gold_idx": 11,
+    "previous": [
+      3
+    ],
+    "gold": 17811,
+    "seen": [
+      17839
+    ],
+    "pair": "Roman Catholicism in Lesotho part of",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__31050_725495_49925_267352",
+    "step": 3,
+    "main": "What movement did the person who wanted to reform and address the church that the general population converted to lead?",
+    "bridges": [
+      "Catholic Church"
+    ],
+    "relation_proxy": "who wanted to reform and address",
+    "gold_idx": 10,
+    "previous": [
+      3,
+      11
+    ],
+    "gold": 17780,
+    "seen": [
+      17839,
+      17811
+    ],
+    "pair": "Catholic Church who wanted to reform and address",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__31050_725495_49925_267352",
+    "step": 4,
+    "main": "What movement did the person who wanted to reform and address the church that the general population converted to lead?",
+    "bridges": [
+      "Martin Luther"
+    ],
+    "relation_proxy": "movement",
+    "gold_idx": 15,
+    "previous": [
+      3,
+      11,
+      10
+    ],
+    "gold": 17873,
+    "seen": [
+      17839,
+      17811,
+      17780
+    ],
+    "pair": "Martin Luther movement",
+    "main_rank20": 0,
+    "pair_rank20": 10
+  },
+  {
+    "id": "4hop3__650050_88460_30152_20999",
+    "step": 2,
+    "main": "How were people from whom the new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the natural boundary between Thailand and A Doi's country?",
+    "bridges": [
+      "Laos"
+    ],
+    "relation_proxy": "what natural boundary lies between thailand and",
+    "gold_idx": 1,
+    "previous": [
+      11
+    ],
+    "gold": 17897,
+    "seen": [
+      17980
+    ],
+    "pair": "Laos what natural boundary lies between thailand and",
+    "main_rank20": 0,
+    "pair_rank20": 4
+  },
+  {
+    "id": "4hop3__650050_88460_30152_20999",
+    "step": 4,
+    "main": "How were people from whom the new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the natural boundary between Thailand and A Doi's country?",
+    "bridges": [
+      "the Portuguese",
+      "Myanmar"
+    ],
+    "relation_proxy": "How were the expelled from",
+    "gold_idx": 19,
+    "previous": [
+      11,
+      1,
+      3
+    ],
+    "gold": 17911,
+    "seen": [
+      17980,
+      17897,
+      12441
+    ],
+    "pair": "the Portuguese Myanmar How were the expelled from",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop3__507819_88460_30152_20999",
+    "step": 2,
+    "main": "How were the same people who the Somali Muslim Ajuran Empire declared independence from expelled from the natural boundary between Thailand and the country where Route 3 is found?",
+    "bridges": [
+      "Laos"
+    ],
+    "relation_proxy": "what natural boundary lies between thailand and",
+    "gold_idx": 8,
+    "previous": [
+      16
+    ],
+    "gold": 17897,
+    "seen": [
+      18019
+    ],
+    "pair": "Laos what natural boundary lies between thailand and",
+    "main_rank20": 8,
+    "pair_rank20": 4
+  },
+  {
+    "id": "4hop3__507819_88460_30152_20999",
+    "step": 4,
+    "main": "How were the same people who the Somali Muslim Ajuran Empire declared independence from expelled from the natural boundary between Thailand and the country where Route 3 is found?",
+    "bridges": [
+      "the Portuguese",
+      "Myanmar"
+    ],
+    "relation_proxy": "How were the expelled from",
+    "gold_idx": 2,
+    "previous": [
+      16,
+      8,
+      10
+    ],
+    "gold": 17911,
+    "seen": [
+      18019,
+      17897,
+      12441
+    ],
+    "pair": "the Portuguese Myanmar How were the expelled from",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop2__71753_729371_70784_61381",
+    "step": 3,
+    "main": "When was the region immediately north of the region home to Israel and the location of Operation Earnest Will established?",
+    "bridges": [
+      "Middle East,",
+      "Persian Gulf"
+    ],
+    "relation_proxy": "what region lies immediately to the north of and",
+    "gold_idx": 4,
+    "previous": [
+      2,
+      5
+    ],
+    "gold": 18034,
+    "seen": [
+      18043,
+      18077
+    ],
+    "pair": "Middle East, Persian Gulf what region lies immediately to the north of and",
+    "main_rank20": 0,
+    "pair_rank20": 7
+  },
+  {
+    "id": "4hop2__71753_729371_70784_61381",
+    "step": 4,
+    "main": "When was the region immediately north of the region home to Israel and the location of Operation Earnest Will established?",
+    "bridges": [
+      "Kingdom of Saudi Arabia"
+    ],
+    "relation_proxy": "when was established",
+    "gold_idx": 0,
+    "previous": [
+      2,
+      5,
+      4
+    ],
+    "gold": 18115,
+    "seen": [
+      18043,
+      18077,
+      18034
+    ],
+    "pair": "Kingdom of Saudi Arabia when was established",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "4hop1__342858_131850_33952_34109",
+    "step": 2,
+    "main": "What is the PBS station in the second largest city in the state where Yuma's Library District is located?",
+    "bridges": [
+      "Yuma County"
+    ],
+    "relation_proxy": "Which state is Library District located",
+    "gold_idx": 18,
+    "previous": [
+      7
+    ],
+    "gold": 18182,
+    "seen": [
+      18183
+    ],
+    "pair": "Yuma County Which state is Library District located",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__342858_131850_33952_34109",
+    "step": 3,
+    "main": "What is the PBS station in the second largest city in the state where Yuma's Library District is located?",
+    "bridges": [
+      "Arizona"
+    ],
+    "relation_proxy": "What is the second largest city in",
+    "gold_idx": 16,
+    "previous": [
+      7,
+      18
+    ],
+    "gold": 18184,
+    "seen": [
+      18183,
+      18182
+    ],
+    "pair": "Arizona What is the second largest city in",
+    "main_rank20": 8,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__342858_131850_33952_34109",
+    "step": 4,
+    "main": "What is the PBS station in the second largest city in the state where Yuma's Library District is located?",
+    "bridges": [
+      "Tucson"
+    ],
+    "relation_proxy": "What is 's PBS station",
+    "gold_idx": 15,
+    "previous": [
+      7,
+      18,
+      16
+    ],
+    "gold": 17203,
+    "seen": [
+      18183,
+      18182,
+      18184
+    ],
+    "pair": "Tucson What is 's PBS station",
+    "main_rank20": 5,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__105401_17130_70784_61381",
+    "step": 2,
+    "main": "When was the region immediately north of the region of the country in Strangers No More and the Persian Gulf established?",
+    "bridges": [
+      "Israel"
+    ],
+    "relation_proxy": "Where is located",
+    "gold_idx": 4,
+    "previous": [
+      16
+    ],
+    "gold": 18280,
+    "seen": [
+      18297
+    ],
+    "pair": "Israel Where is located",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__105401_17130_70784_61381",
+    "step": 3,
+    "main": "When was the region immediately north of the region of the country in Strangers No More and the Persian Gulf established?",
+    "bridges": [
+      "Middle East"
+    ],
+    "relation_proxy": "what region lies immediately to the north of and the persian gulf",
+    "gold_idx": 14,
+    "previous": [
+      16,
+      4
+    ],
+    "gold": 18034,
+    "seen": [
+      18297,
+      18280
+    ],
+    "pair": "Middle East what region lies immediately to the north of and the persian gulf",
+    "main_rank20": 1,
+    "pair_rank20": 6
+  },
+  {
+    "id": "4hop1__105401_17130_70784_61381",
+    "step": 4,
+    "main": "When was the region immediately north of the region of the country in Strangers No More and the Persian Gulf established?",
+    "bridges": [
+      "Kingdom of Saudi Arabia"
+    ],
+    "relation_proxy": "when was established",
+    "gold_idx": 11,
+    "previous": [
+      16,
+      4,
+      14
+    ],
+    "gold": 18115,
+    "seen": [
+      18297,
+      18280,
+      18034
+    ],
+    "pair": "Kingdom of Saudi Arabia when was established",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "4hop1__161605_32392_823060_610794",
+    "step": 2,
+    "main": "What county is the city that shares a border with the state capital of the state where Darlington County located in?",
+    "bridges": [
+      "South Carolina"
+    ],
+    "relation_proxy": "What city became the state capital of",
+    "gold_idx": 14,
+    "previous": [
+      11
+    ],
+    "gold": 18336,
+    "seen": [
+      18345
+    ],
+    "pair": "South Carolina What city became the state capital of",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "4hop1__161605_32392_823060_610794",
+    "step": 3,
+    "main": "What county is the city that shares a border with the state capital of the state where Darlington County located in?",
+    "bridges": [
+      "Columbia"
+    ],
+    "relation_proxy": "shares border with",
+    "gold_idx": 10,
+    "previous": [
+      11,
+      14
+    ],
+    "gold": 18342,
+    "seen": [
+      18345,
+      18336
+    ],
+    "pair": "Columbia shares border with",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "4hop1__161605_32392_823060_610794",
+    "step": 4,
+    "main": "What county is the city that shares a border with the state capital of the state where Darlington County located in?",
+    "bridges": [
+      "Forest Acres"
+    ],
+    "relation_proxy": "located in the administrative territorial entity",
+    "gold_idx": 8,
+    "previous": [
+      11,
+      14,
+      10
+    ],
+    "gold": 18341,
+    "seen": [
+      18345,
+      18336,
+      18342
+    ],
+    "pair": "Forest Acres located in the administrative territorial entity",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "4hop1__360072_508773_85832_745702",
+    "step": 2,
+    "main": "Who is the child of the Italian navigator who sailed for England and explored the eastern coast of the continent Francisco Bojado's birthplace is located?",
+    "bridges": [
+      "Guadalajara"
+    ],
+    "relation_proxy": "continent",
+    "gold_idx": 12,
+    "previous": [
+      9
+    ],
+    "gold": 18799,
+    "seen": [
+      18796
+    ],
+    "pair": "Guadalajara continent",
+    "main_rank20": 0,
+    "pair_rank20": 0
+  },
+  {
+    "id": "4hop1__360072_508773_85832_745702",
+    "step": 3,
+    "main": "Who is the child of the Italian navigator who sailed for England and explored the eastern coast of the continent Francisco Bojado's birthplace is located?",
+    "bridges": [
+      "North America"
+    ],
+    "relation_proxy": "who was the italian navigator sailing for england that explored the eastern coast of",
+    "gold_idx": 14,
+    "previous": [
+      9,
+      12
+    ],
+    "gold": 18801,
+    "seen": [
+      18796,
+      18799
+    ],
+    "pair": "North America who was the italian navigator sailing for england that explored the eastern coast of",
+    "main_rank20": 1,
+    "pair_rank20": 2
+  },
+  {
+    "id": "4hop1__360072_508773_85832_745702",
+    "step": 4,
+    "main": "Who is the child of the Italian navigator who sailed for England and explored the eastern coast of the continent Francisco Bojado's birthplace is located?",
+    "bridges": [
+      "John Cabot"
+    ],
+    "relation_proxy": "child",
+    "gold_idx": 17,
+    "previous": [
+      9,
+      12,
+      14
+    ],
+    "gold": 18804,
+    "seen": [
+      18796,
+      18799,
+      18801
+    ],
+    "pair": "John Cabot child",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__55129_80460",
+    "step": 2,
+    "main": "What is the current population in 2017 of the country being the defending champions of champions trophy?",
+    "bridges": [
+      "Pakistan"
+    ],
+    "relation_proxy": "what is the current population of 2017",
+    "gold_idx": 18,
+    "previous": [
+      5
+    ],
+    "gold": 12361,
+    "seen": [
+      19340
+    ],
+    "pair": "Pakistan what is the current population of 2017",
+    "main_rank20": 8,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__13574_13498",
+    "step": 2,
+    "main": "How many UEFA Super Cup awards have been received by the team that has won the treble competitions twice?",
+    "bridges": [
+      "Barcelona"
+    ],
+    "relation_proxy": "How many UEFA Super Cup awards does have",
+    "gold_idx": 4,
+    "previous": [
+      0
+    ],
+    "gold": 19442,
+    "seen": [
+      3836
+    ],
+    "pair": "Barcelona How many UEFA Super Cup awards does have",
+    "main_rank20": 13,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__103889_86452",
+    "step": 2,
+    "main": "When did Burma change its name to the country of origin of Zaw Win Thet, that he represented at the 2012 Olympics?",
+    "bridges": [
+      "Myanmar"
+    ],
+    "relation_proxy": "when did burma change its name to",
+    "gold_idx": 17,
+    "previous": [
+      13
+    ],
+    "gold": 18026,
+    "seen": [
+      19685
+    ],
+    "pair": "Myanmar when did burma change its name to",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "2hop__85753_64503",
+    "step": 2,
+    "main": "How deep is the Riverwalk in San Antonio in the state that still uses electric chair?",
+    "bridges": [
+      "Texas"
+    ],
+    "relation_proxy": "how deep is the riverwalk in san antonio",
+    "gold_idx": 19,
+    "previous": [
+      16
+    ],
+    "gold": 19936,
+    "seen": [
+      19933
+    ],
+    "pair": "Texas how deep is the riverwalk in san antonio",
+    "main_rank20": 3,
+    "pair_rank20": 3
+  },
+  {
+    "id": "3hop1__159728_91191_156667",
+    "step": 2,
+    "main": "What was the name of the spouse of the first convert to the most prevalent religion in Jordan?",
+    "bridges": [
+      "Islam"
+    ],
+    "relation_proxy": "who was the first convert to the faith called",
+    "gold_idx": 17,
+    "previous": [
+      6
+    ],
+    "gold": 20155,
+    "seen": [
+      20532
+    ],
+    "pair": "Islam who was the first convert to the faith called",
+    "main_rank20": 7,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__159728_91191_156667",
+    "step": 3,
+    "main": "What was the name of the spouse of the first convert to the most prevalent religion in Jordan?",
+    "bridges": [
+      "Ali"
+    ],
+    "relation_proxy": "What is 's spouse's name",
+    "gold_idx": 15,
+    "previous": [
+      6,
+      17
+    ],
+    "gold": 7836,
+    "seen": [
+      20532,
+      20155
+    ],
+    "pair": "Ali What is 's spouse's name",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop2__104979_23308_28343",
+    "step": 3,
+    "main": "When did the troops of the country blamed for the stagnation and failure of the Tripartite discussion leave the country known for Afghan bread?",
+    "bridges": [
+      "the Soviets",
+      "Afghanistan"
+    ],
+    "relation_proxy": "When did the leave",
+    "gold_idx": 9,
+    "previous": [
+      19,
+      2
+    ],
+    "gold": 20487,
+    "seen": [
+      20593,
+      6843
+    ],
+    "pair": "the Soviets Afghanistan When did the leave",
+    "main_rank20": 0,
+    "pair_rank20": 18
+  },
+  {
+    "id": "3hop1__131820_59747_48534",
+    "step": 2,
+    "main": "Who is Grant Park, in the largest city by population in the state where WEKL is found, named after?",
+    "bridges": [
+      "Georgia"
+    ],
+    "relation_proxy": "what is the largest city in by population",
+    "gold_idx": 16,
+    "previous": [
+      8
+    ],
+    "gold": 18501,
+    "seen": [
+      18445
+    ],
+    "pair": "Georgia what is the largest city in by population",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__131820_59747_48534",
+    "step": 3,
+    "main": "Who is Grant Park, in the largest city by population in the state where WEKL is found, named after?",
+    "bridges": [
+      "Atlanta"
+    ],
+    "relation_proxy": "who is grant park in named after",
+    "gold_idx": 14,
+    "previous": [
+      8,
+      16
+    ],
+    "gold": 20961,
+    "seen": [
+      18445,
+      18501
+    ],
+    "pair": "Atlanta who is grant park in named after",
+    "main_rank20": 0,
+    "pair_rank20": 2
+  },
+  {
+    "id": "3hop2__30152_105895_20999",
+    "step": 3,
+    "main": "What forced the departure from the country responsible for Phoe Pyonn Cho of the people once defied by new coinage?",
+    "bridges": [
+      "the Portuguese",
+      "Myanmar"
+    ],
+    "relation_proxy": "How were the expelled from",
+    "gold_idx": 11,
+    "previous": [
+      10,
+      12
+    ],
+    "gold": 17911,
+    "seen": [
+      12441,
+      21008
+    ],
+    "pair": "the Portuguese Myanmar How were the expelled from",
+    "main_rank20": 0,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__139787_88110_77129",
+    "step": 2,
+    "main": "What was the first OS to support Hyper-V from the company the letters MS stands for in the network that broadcasts Buchanan & Press?",
+    "bridges": [
+      "MSNBC"
+    ],
+    "relation_proxy": "what do the letters ms in stand for",
+    "gold_idx": 14,
+    "previous": [
+      2
+    ],
+    "gold": 20223,
+    "seen": [
+      21064
+    ],
+    "pair": "MSNBC what do the letters ms in stand for",
+    "main_rank20": 9,
+    "pair_rank20": 1
+  },
+  {
+    "id": "3hop1__139787_88110_77129",
+    "step": 3,
+    "main": "What was the first OS to support Hyper-V from the company the letters MS stands for in the network that broadcasts Buchanan & Press?",
+    "bridges": [
+      "Microsoft"
+    ],
+    "relation_proxy": "what was the first os to support hyper-v",
+    "gold_idx": 1,
+    "previous": [
+      2,
+      14
+    ],
+    "gold": 20882,
+    "seen": [
+      21064,
+      20223
+    ],
+    "pair": "Microsoft what was the first os to support hyper-v",
+    "main_rank20": 1,
+    "pair_rank20": 1
+  }
+]

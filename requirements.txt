@@ -1,0 +1,10 @@
+torch==2.7.1
+transformers==4.53.3
+peft==0.17.1
+accelerate==1.9.0
+bitsandbytes==0.50.2
+sentence-transformers==5.1.2
+sentencepiece==0.2.3
+faiss-cpu==1.16.0
+numpy==2.2.6
+requests==2.34.2

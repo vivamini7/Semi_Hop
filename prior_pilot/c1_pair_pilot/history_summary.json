@@ -1,0 +1,29 @@
+{
+ "old": {
+  "rel": 31,
+  "both": 29
+ },
+ "main": {
+  "rel": 36,
+  "both": 32
+ },
+ "history": {
+  "rel": 37,
+  "both": 33
+ },
+ "miss_by_vocab": {
+  "absent": 86,
+  "present": 22
+ },
+ "old_to_history": {
+  "(True, True)": 29,
+  "(False, False)": 78,
+  "(False, True)": 4
+ },
+ "main_to_history": {
+  "(True, True)": 31,
+  "(False, False)": 77,
+  "(False, True)": 2,
+  "(True, False)": 1
+ }
+}

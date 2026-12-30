@@ -1,0 +1,1606 @@
+[
+ {
+  "id": "2hop__611178_131968",
+  "step": 2,
+  "main": "Which is the body of water by the village which borders Long Ditton?",
+  "gold": [
+   {
+    "value": "Thames Ditton",
+    "old": 21,
+    "new": 5,
+    "priority": [
+     0,
+     6,
+     0,
+     -41
+    ],
+    "sentence": "The Rythe is a river or stream in north Surrey, England which is generally open and which is a natural woodland feature for approximately half of its course before being variously culverted and a suburban garden feature, passing between Thames Ditton and Long Ditton, then discharging into the Thames, its longest branch is the Arbrook which drains Arbrook Common, a woodland of the mainly wooded Esher Commons."
+   }
+  ],
+  "old_top": [
+   "long ditton",
+   "rythe",
+   "surrey",
+   "england",
+   "approximately half",
+   "thames",
+   "arbrook",
+   "arbrook common",
+   "esher commons",
+   "which",
+   "the body",
+   "water"
+  ],
+  "new_top": [
+   "surrey",
+   "england",
+   "thames",
+   "rythe",
+   "thames ditton",
+   "esher commons",
+   "arbrook common",
+   "the rythe",
+   "north surrey",
+   "arbrook",
+   "the arbrook",
+   "the thames"
+  ],
+  "old_relations": [
+   "Which is the body of water by",
+   "place of birth",
+   "headquarters location",
+   "residence",
+   "place of death"
+  ],
+  "new_relations": [
+   "which is the body of water by",
+   "place of birth",
+   "residence",
+   "headquarters location",
+   "place of death"
+  ],
+  "old_gold_relation": "Which is the body of water by",
+  "gold_template": "which is the body of water by",
+  "old_b": false,
+  "new_b": true,
+  "old_r": true,
+  "rescored_r": true,
+  "new_r": true
+ },
+ {
+  "id": "2hop__22885_160040",
+  "step": 2,
+  "main": "Who is the guy defending stuff from the religious scripture that fits into a large, loose definition of legal literature?",
+  "gold": [
+   {
+    "value": "the Bible",
+    "old": 22,
+    "new": 13,
+    "priority": [
+     0,
+     4,
+     0,
+     -26
+    ],
+    "sentence": "Some writings of Plato and Aristotle, the law tables of Hammurabi of Babylon, or even the early parts of the Bible could be seen as legal literature."
+   }
+  ],
+  "old_top": [
+   "plato",
+   "aristotle",
+   "hammurabi of babylon",
+   "bible",
+   "the corpus juris civilis",
+   "justinian",
+   "the byzantine empire",
+   "constitutions",
+   "samuel dean",
+   "who",
+   "the guy",
+   "stuff"
+  ],
+  "new_top": [
+   "plato",
+   "aristotle",
+   "bible",
+   "the byzantine empire",
+   "justinian",
+   "hammurabi of babylon",
+   "samuel dean",
+   "constitutions",
+   "justinian i",
+   "hammurabi",
+   "babylon",
+   "the corpus juris civilis"
+  ],
+  "old_relations": [
+   "place of birth",
+   "spouse",
+   "In what city did die",
+   "country of citizenship",
+   "located in or next to body of water"
+  ],
+  "new_relations": [
+   "place of birth",
+   "record label",
+   "spouse",
+   "in what city did die",
+   "located in the administrative territorial entity"
+  ],
+  "old_gold_relation": "Who is the guy defending this stuff from the",
+  "gold_template": "who is the guy defending this stuff from the",
+  "old_b": false,
+  "new_b": false,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "2hop__37656_36240",
+  "step": 2,
+  "main": "What specific part of the document that is the highest authority in Protestantism for morals reference Mary?",
+  "gold": [
+   {
+    "value": "the Bible",
+    "old": 25,
+    "new": 4,
+    "priority": [
+     0,
+     6,
+     0,
+     -72
+    ],
+    "sentence": "The various denominations generally emphasize the priesthood of all believers, the doctrine of justification by faith alone (sola fide) rather than by or with good works, and a belief in the Bible alone (rather than with Catholic tradition) as the highest authority in matters of faith and morals (sola scriptura)."
+   }
+  ],
+  "old_top": [
+   "protestantism",
+   "mary",
+   "bible",
+   "catholic",
+   "church",
+   "roman catholic",
+   "eucharist",
+   "five",
+   "the roman catholic church",
+   "the day",
+   "what specific part",
+   "the document"
+  ],
+  "new_top": [
+   "church",
+   "eucharist",
+   "bible",
+   "the bible",
+   "christ",
+   "the church",
+   "the eucharist",
+   "the roman catholic church",
+   "all believers",
+   "the notion",
+   "roman catholic",
+   "the doctrine"
+  ],
+  "old_relations": [
+   "The shift away from what genre of is Kanye credited for",
+   "who was given authority under the to choose the president in 1824",
+   "what is the passport issuing authority in",
+   "Which court is the highest court in",
+   "Who is"
+  ],
+  "new_relations": [
+   "what is the passport issuing authority in",
+   "who was given authority under the to choose the president in 1824",
+   "the shift away from what genre of is person credited for",
+   "which court is the highest court in",
+   "who has over sight of"
+  ],
+  "old_gold_relation": "What specific part the does this document reference for Mary",
+  "gold_template": "what specific part the does this document reference for person",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "2hop__65576_80026",
+  "step": 2,
+  "main": "Who played the spoilt character in Charlie and the Chocolate Factory?",
+  "gold": [
+   {
+    "value": "Veruca Salt",
+    "old": 14,
+    "new": 2,
+    "priority": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "sentence": "Veruca Salt is a greedy, demanding, manipulative and stingy brat."
+   }
+  ],
+  "old_top": [
+   "charlie and the chocolate factory",
+   "2005",
+   "two",
+   "four",
+   "six",
+   "three",
+   "21",
+   "willy wonka",
+   "second",
+   "third",
+   "veruca",
+   "dahl"
+  ],
+  "new_top": [
+   "the united kingdom",
+   "veruca salt",
+   "veruca",
+   "willy wonka",
+   "dahl",
+   "a golden ticket",
+   "she",
+   "both films",
+   "second",
+   "the second person",
+   "every single thing",
+   "a greedy demanding manipulative and stingy brat"
+  ],
+  "old_relations": [
+   "performer",
+   "where does the snake river in start",
+   "who played opie on the show",
+   "who was in home and away",
+   "who plays in the man who invented christmas"
+  ],
+  "new_relations": [
+   "performer",
+   "who played on walk the line",
+   "where does the snake river in start",
+   "record label",
+   "who was in home and away"
+  ],
+  "old_gold_relation": "who played in willy wonka and the chocolate factory",
+  "gold_template": "who played in willy wonka and the chocolate factory",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop1__458916_651917_47686",
+  "step": 3,
+  "main": "Where do greyhound buses leave from in the birthplace of Spirit If...'s performer?",
+  "gold": [
+   {
+    "value": "Toronto",
+    "old": 16,
+    "new": 3,
+    "priority": [
+     1,
+     1,
+     0,
+     -25
+    ],
+    "sentence": "Kevin Drew (born September 9, 1976) is a Canadian musician and songwriter who, together with Brendan Canning, founded the expansive Toronto baroque-pop collective Broken Social Scene."
+   }
+  ],
+  "old_top": [
+   "spirit",
+   "brendan canning s",
+   "something for all of us",
+   "second",
+   "2008",
+   "first",
+   "broken social scene presents",
+   "broken social scene",
+   "kc accidental",
+   "drew",
+   "charles spearin",
+   "kevin drew"
+  ],
+  "new_top": [
+   "brendan canning",
+   "drew",
+   "toronto",
+   "kc accidental",
+   "charles spearin",
+   "broken social scene",
+   "brendan canning s",
+   "kevin drew",
+   "founder kevin drew",
+   "broken social scene presents",
+   "september",
+   "september 9 1976"
+  ],
+  "old_relations": [
+   "when did blue man group start in",
+   "located in the administrative territorial entity",
+   "what was the first hotel built in",
+   "how many bullets where shot in",
+   "who owns the south point casino"
+  ],
+  "new_relations": [
+   "when did blue man group start in",
+   "located in the administrative territorial entity",
+   "when did hurricane sandy hit",
+   "what was the first hotel built in",
+   "who owns the south point casino"
+  ],
+  "old_gold_relation": "where do greyhound buses leave from in",
+  "gold_template": "where do greyhound buses leave from in",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop2__132957_295815_40768",
+  "step": 3,
+  "main": "When did the maker of the Acura Legend, the manufacturer of Toyopet Master, and Nissan open US assembly plants?",
+  "gold": [
+   {
+    "value": "Honda",
+    "old": 10,
+    "new": 13,
+    "priority": [
+     1,
+     4,
+     -1,
+     -30
+    ],
+    "sentence": "The Acura Legend is a mid-size luxury/executive car manufactured by Honda."
+   },
+   {
+    "value": "Toyota",
+    "old": 26,
+    "new": 10,
+    "priority": [
+     1,
+     1,
+     0,
+     -119
+    ],
+    "sentence": "They were built until replaced by a new Crown-based Masterline in March 1959, for the Toyota Store sales channel."
+   }
+  ],
+  "old_top": [
+   "the acura legend",
+   "toyopet master",
+   "nissan",
+   "us",
+   "masterline",
+   "two",
+   "u s",
+   "canada",
+   "china",
+   "honda",
+   "acura",
+   "1985 to 1995"
+  ],
+  "new_top": [
+   "masterline",
+   "u s",
+   "china",
+   "japan",
+   "canada",
+   "sg",
+   "the masterline rr19",
+   "crown",
+   "coronaline",
+   "toyota",
+   "the master",
+   "november"
+  ],
+  "old_relations": [
+   "when did split from",
+   "who is the leader of 2017",
+   "George IV of place of death",
+   "In what year was the suspension of the death penalty in ended",
+   "in who picks the prime minister"
+  ],
+  "new_relations": [
+   "when did split from",
+   "place of death",
+   "in who picks the prime minister",
+   "in what year was the suspension of the death penalty in ended",
+   "how many publix stores are there in"
+  ],
+  "old_gold_relation": "When did , and Nissan open US assembly plants",
+  "gold_template": "when did and org open gpe assembly plants",
+  "old_b": false,
+  "new_b": false,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop2__326964_7721_7713",
+  "step": 3,
+  "main": "How long had the city at the center of East Asia during the North-South division been the capitol city of Yaxing Coach's headquarters location?",
+  "gold": [
+   {
+    "value": "Nanjing",
+    "old": 5,
+    "new": 1,
+    "priority": [
+     1,
+     6,
+     0,
+     -9
+    ],
+    "sentence": "During the period of North–South division, Nanjing remained the capital of the Southern dynasties for more than two and a half centuries."
+   },
+   {
+    "value": "Yangzhou",
+    "old": 13,
+    "new": 3,
+    "priority": [
+     1,
+     2,
+     -1,
+     -17
+    ],
+    "sentence": "Yaxing Coach (Yangzhou Yaxing Motor Coach Co., Ltd) is a bus manufacturer based in Yangzhou, Jiangsu, China."
+   }
+  ],
+  "old_top": [
+   "east asia",
+   "the north south",
+   "yaxing coach s",
+   "north",
+   "nanjing",
+   "southern",
+   "more than two and a half",
+   "about 5 1",
+   "more than 1 4 million",
+   "280 000",
+   "yaxing coach",
+   "yangzhou yaxing motor coach co ltd"
+  ],
+  "new_top": [
+   "nanjing",
+   "china",
+   "yangzhou",
+   "jiangsu",
+   "jiangsu yaxing",
+   "the period",
+   "asiastar",
+   "the yaxing",
+   "yangzhou yaxing motor coach co ltd",
+   "southern",
+   "this time",
+   "the capital"
+  ],
+  "old_relations": [
+   "In what year was conquered",
+   "when was the circus maximus built in",
+   "Who has been designated as the first Emperor of",
+   "how long was become human in development for",
+   "when was way down by released"
+  ],
+  "new_relations": [
+   "in what year was conquered",
+   "when was the circus maximus built in",
+   "who has been designated as the first emperor of",
+   "by which century had started becoming a prominent capital city",
+   "what was the pantheon in used for"
+  ],
+  "old_gold_relation": "How long had been the capital city of",
+  "gold_template": "how long had been the capital city of",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop2__127483_19639_10557",
+  "step": 3,
+  "main": "What was the language Auctor comes from during the era of the king who united the tribes in the 9th century later known as?",
+  "gold": [
+   {
+    "value": "Latin",
+    "old": 30,
+    "new": 24,
+    "priority": [
+     1,
+     1,
+     -1,
+     -2
+    ],
+    "sentence": "Auctor is Latin for author or originator."
+   },
+   {
+    "value": "Charlemagne",
+    "old": 5,
+    "new": 11,
+    "priority": [
+     1,
+     10,
+     0,
+     -114
+    ],
+    "sentence": "By the 9th century, the large tribes which lived on the territory of modern Germany had been united under the rule of the Frankish king Charlemagne, known in German as Karl der Große."
+   }
+  ],
+  "old_top": [
+   "the 9th century later",
+   "the 9th century",
+   "germany",
+   "frankish",
+   "charlemagne",
+   "german",
+   "karl der grosse",
+   "germanic",
+   "the saxons",
+   "franci",
+   "thuringii",
+   "alamanni"
+  ],
+  "new_top": [
+   "the roman empire",
+   "franci",
+   "thuringii",
+   "eastern germany",
+   "alamanni",
+   "german",
+   "germany",
+   "bavarii",
+   "frisians",
+   "germans",
+   "charlemagne",
+   "karl der grosse"
+  ],
+  "old_relations": [
+   "The people that lived in the British Isles during the era spoke which language",
+   "child",
+   "of followed by",
+   "Are these other languages learned in the as popular as",
+   "when did start"
+  ],
+  "new_relations": [
+   "the people that lived in the british isles during the era spoke which language",
+   "child",
+   "followed by",
+   "who was the king of that abdicated",
+   "are these other languages learned in the as popular as"
+  ],
+  "old_gold_relation": "What was the of 's era later known as",
+  "gold_template": "what was the of s era later known as",
+  "old_b": false,
+  "new_b": false,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop1__373866_5189_63702",
+  "step": 3,
+  "main": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+  "gold": [
+   {
+    "value": "the USSR",
+    "old": 57,
+    "new": 7,
+    "priority": [
+     0,
+     7,
+     0,
+     -77
+    ],
+    "sentence": "Furthermore, the Supreme Commander of the Unified Armed Forces of the Warsaw Treaty Organization which commands and controls all the military forces of the member countries was also a First Deputy Minister of Defense of the USSR, and the Chief of Combined Staff of the Unified Armed Forces of the Warsaw Treaty Organization was also a First Deputy Chief of the General Staff of the Armed Forces of the USSR."
+   }
+  ],
+  "old_top": [
+   "u s",
+   "the people s socialist republic of albania",
+   "people s hero of albania",
+   "albania",
+   "the warsaw treaty s",
+   "two fold",
+   "the political consultative committee",
+   "the combined command of pact armed forces",
+   "warsaw",
+   "poland",
+   "the unified armed forces of the warsaw treaty organization",
+   "first"
+  ],
+  "new_top": [
+   "warsaw",
+   "poland",
+   "socialist labour",
+   "ussr",
+   "first",
+   "the combined command of pact armed forces",
+   "the ussr",
+   "combined staff",
+   "the chief",
+   "defense",
+   "hero",
+   "the warsaw treaty s"
+  ],
+  "old_relations": [
+   "when did the us and become allies",
+   "who won the election for president of",
+   "What was the trade route between german and",
+   "when did swedish become the official language of",
+   "In which century did invade Afghanistan"
+  ],
+  "new_relations": [
+   "when did take control of",
+   "when did the gpe and become allies",
+   "who won the election for president of",
+   "what was the trade route between german and",
+   "what year did gain independence from gpe"
+  ],
+  "old_gold_relation": "when did the us and become allies",
+  "gold_template": "when did the gpe and become allies",
+  "old_b": false,
+  "new_b": true,
+  "old_r": true,
+  "rescored_r": true,
+  "new_r": true
+ },
+ {
+  "id": "3hop1__73796_87694_124169",
+  "step": 2,
+  "main": "When did the Governorship end of the city that contains the basilica named after the saint who was the apostle that was crucified upside down?",
+  "gold": [
+   {
+    "value": "Peter",
+    "old": 17,
+    "new": 5,
+    "priority": [
+     1,
+     2,
+     0,
+     -5
+    ],
+    "sentence": "According to Christian tradition, Peter was crucified in Rome under Emperor Nero Augustus Caesar."
+   }
+  ],
+  "old_top": [
+   "jesus",
+   "the clementine chapel",
+   "june",
+   "1736",
+   "saint peter",
+   "st peter s",
+   "basilica",
+   "the feast of saints peter",
+   "paul",
+   "confessio",
+   "st peter s basilica",
+   "pope paul vi"
+  ],
+  "new_top": [
+   "rome",
+   "confessio",
+   "jesus",
+   "saint peter",
+   "peter",
+   "st peter s",
+   "st peter s basilica",
+   "nero augustus caesar",
+   "paul",
+   "pope paul vi",
+   "the clementine chapel",
+   "francis"
+  ],
+  "old_relations": [
+   "On what date did Battle of end",
+   "where is located on the map",
+   "who is the city of named after",
+   "contains administrative territorial entity",
+   "who was in charge of colony"
+  ],
+  "new_relations": [
+   "on what date did person of end",
+   "who is the city of named after",
+   "shares border with",
+   "is the exact reason known that got person for",
+   "where is located on the map"
+  ],
+  "old_gold_relation": "st. ’s basilica the head of the catholic religion is located in",
+  "gold_template": "st s basilica the head of the catholic religion is located in",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop2__161324_14670_8987_8529",
+  "step": 3,
+  "main": "A country's military branch, the equivalent of which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country occupied by the Nazi's. When was the word \"Slavs\" used in the national anthem of the unprepared country?",
+  "gold": [
+   {
+    "value": "the Army",
+    "old": 63,
+    "new": 47,
+    "priority": [
+     0,
+     5,
+     0,
+     -21
+    ],
+    "sentence": "Currently, the army is divided into the Regular Army, the Army Reserve, and the Army National Guard."
+   },
+   {
+    "value": "Czechoslovakia",
+    "old": 27,
+    "new": 9,
+    "priority": [
+     1,
+     4,
+     -1,
+     -113
+    ],
+    "sentence": "It was issued just five days after the Nazi occupation of Czechoslovakia."
+   }
+  ],
+  "old_top": [
+   "us",
+   "the air defense artillery",
+   "nazi",
+   "the militia act",
+   "1903",
+   "national guard",
+   "national guardsmen",
+   "the u s army",
+   "air defense artillery infantry aviation",
+   "signal corps",
+   "corps of engineers",
+   "armor"
+  ],
+  "new_top": [
+   "armor",
+   "corps of engineers",
+   "the president",
+   "signal corps",
+   "italy",
+   "national guard",
+   "the united kingdom",
+   "the u s army",
+   "czechoslovakia",
+   "france",
+   "japan",
+   "national guardsmen"
+  ],
+  "old_relations": [
+   "when was the national anthem of written",
+   "what is the name of the national anthem of",
+   "when was occupied by germany in ww2",
+   "who has written the national anthem of",
+   "what is the equivalent of the"
+  ],
+  "new_relations": [
+   "what is the equivalent of the",
+   "when was the national anthem of written",
+   "when was occupied by gpe in gpe",
+   "what is the name of the national anthem of",
+   "who is the current prime minister of"
+  ],
+  "old_gold_relation": "What was unprepared for the invasion of",
+  "gold_template": "what was unprepared for the invasion of",
+  "old_b": false,
+  "new_b": false,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop2__161324_14670_8987_8529",
+  "step": 4,
+  "main": "A country's military branch, the equivalent of which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country occupied by the Nazi's. When was the word \"Slavs\" used in the national anthem of the unprepared country?",
+  "gold": [
+   {
+    "value": "Yugoslavia",
+    "old": 15,
+    "new": 7,
+    "priority": [
+     1,
+     5,
+     0,
+     -62
+    ],
+    "sentence": "In April 1969, Tito removed generals Ivan Gošnjak and Rade Hamović in the aftermath of the invasion of Czechoslovakia due to the unpreparedness of the Yugoslav army to respond to a similar invasion of Yugoslavia."
+   }
+  ],
+  "old_top": [
+   "us",
+   "the air defense artillery",
+   "nazi",
+   "the militia act",
+   "1903",
+   "national guard",
+   "national guardsmen",
+   "the u s army",
+   "april 1969",
+   "tito",
+   "ivan gošnjak",
+   "rade hamović"
+  ],
+  "new_top": [
+   "alexander dubček",
+   "prague",
+   "armor",
+   "ivan gošnjak",
+   "tito",
+   "czechoslovakia",
+   "yugoslavia",
+   "rade hamović",
+   "dubček",
+   "soviets",
+   "april",
+   "italy"
+  ],
+  "old_relations": [
+   "located in the administrative territorial entity",
+   "When was Eritrea annexed by",
+   "Crawford House ( , ) instance of",
+   "What other system does use",
+   "National Register of Historic Places listings in , country"
+  ],
+  "new_relations": [
+   "located in the administrative territorial entity",
+   "when was gpe annexed by",
+   "what other system does use",
+   "country",
+   "instance of"
+  ],
+  "old_gold_relation": "When was the word \"Slavs\" used in the national anthem of",
+  "gold_template": "when was the word slavs used in the national anthem of",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop2__567956_14670_8987_8529",
+  "step": 3,
+  "main": "Normalization occurred in Country A that invaded Country B because the military branch that Air Defense Artillery is part of was unprepared. when was the word \"Slavs\" used in the national anthem of Country B?",
+  "gold": [
+   {
+    "value": "the Army",
+    "old": 28,
+    "new": 22,
+    "priority": [
+     0,
+     6,
+     0,
+     -21
+    ],
+    "sentence": "Currently, the army is divided into the Regular Army, the Army Reserve, and the Army National Guard."
+   },
+   {
+    "value": "Czechoslovakia",
+    "old": 12,
+    "new": 7,
+    "priority": [
+     1,
+     4,
+     -1,
+     -10
+    ],
+    "sentence": "Prague underground was an underground culture developed in Prague, Czechoslovakia in the late 1960s and 1970s during the Normalization period."
+   }
+  ],
+  "old_top": [
+   "air defense artillery",
+   "air defense artillery infantry aviation",
+   "signal corps",
+   "corps of engineers",
+   "armor",
+   "the militia act",
+   "1903",
+   "national guard",
+   "national guardsmen",
+   "the u s army",
+   "prague",
+   "czechoslovakia"
+  ],
+  "new_top": [
+   "armor",
+   "prague",
+   "corps of engineers",
+   "the president",
+   "signal corps",
+   "national guard",
+   "czechoslovakia",
+   "national guardsmen",
+   "engineers",
+   "corps",
+   "infantry",
+   "aviation"
+  ],
+  "old_relations": [
+   "when was the national anthem of written",
+   "what is the name of the national anthem of",
+   "when was appointed general of",
+   "Who was in charge of",
+   "largest football stadium in the world"
+  ],
+  "new_relations": [
+   "when was appointed general of",
+   "when was the national anthem of written",
+   "military branch",
+   "who was in charge of",
+   "what is the name of the national anthem of"
+  ],
+  "old_gold_relation": "What was unprepared for the invasion of",
+  "gold_template": "what was unprepared for the invasion of",
+  "old_b": false,
+  "new_b": false,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop2__567956_14670_8987_8529",
+  "step": 4,
+  "main": "Normalization occurred in Country A that invaded Country B because the military branch that Air Defense Artillery is part of was unprepared. when was the word \"Slavs\" used in the national anthem of Country B?",
+  "gold": [
+   {
+    "value": "Yugoslavia",
+    "old": 17,
+    "new": 6,
+    "priority": [
+     1,
+     4,
+     0,
+     -62
+    ],
+    "sentence": "In April 1969, Tito removed generals Ivan Gošnjak and Rade Hamović in the aftermath of the invasion of Czechoslovakia due to the unpreparedness of the Yugoslav army to respond to a similar invasion of Yugoslavia."
+   }
+  ],
+  "old_top": [
+   "air defense artillery",
+   "air defense artillery infantry aviation",
+   "signal corps",
+   "corps of engineers",
+   "armor",
+   "the militia act",
+   "1903",
+   "national guard",
+   "national guardsmen",
+   "the u s army",
+   "april 1969",
+   "tito"
+  ],
+  "new_top": [
+   "alexander dubček",
+   "armor",
+   "czechoslovakia",
+   "tito",
+   "ivan gošnjak",
+   "yugoslavia",
+   "dubček",
+   "rade hamović",
+   "prague",
+   "soviets",
+   "the president",
+   "april"
+  ],
+  "old_relations": [
+   "who claimed a homeland in parts of turkey and",
+   "What term is used in and the to refer to an institution like a German Fachhochschule",
+   "military branch",
+   "Who was the leader of when World War II started",
+   "What other system does use"
+  ],
+  "new_relations": [
+   "when was colonized by",
+   "military branch",
+   "what term is used in and the to refer to an institution like a german fachhochschule",
+   "what other system does use",
+   "who claimed a homeland in parts of turkey and"
+  ],
+  "old_gold_relation": "When was the word \"Slavs\" used in the national anthem of",
+  "gold_template": "when was the word slavs used in the national anthem of",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop1__159467_725495_49925_349426",
+  "step": 4,
+  "main": "Who married the man who wanted to reform the institution behind the denomination constituting 12.6% of Christians in New Zealand?",
+  "gold": [
+   {
+    "value": "Martin Luther",
+    "old": 16,
+    "new": 4,
+    "priority": [
+     1,
+     4,
+     0,
+     -28
+    ],
+    "sentence": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses."
+   }
+  ],
+  "old_top": [
+   "12 6",
+   "christians",
+   "new zealand",
+   "papacy",
+   "the roman curia",
+   "renaissance",
+   "christian",
+   "roman catholicism",
+   "11 8",
+   "8 5",
+   "5 5",
+   "the catholic church"
+  ],
+  "new_top": [
+   "jan hus",
+   "peter waldo",
+   "john wycliffe",
+   "martin luther",
+   "jesus",
+   "luther",
+   "papacy",
+   "bible",
+   "renaissance",
+   "the renaissance",
+   "the roman curia",
+   "scripture"
+  ],
+  "old_relations": [
+   "Who represented during the rule changing debates",
+   "Who publicly wanted peace with",
+   "located in the administrative territorial entity",
+   "Who is 's mother",
+   "Who fathered"
+  ],
+  "new_relations": [
+   "place of death",
+   "who fathered",
+   "who represented during the rule changing debates",
+   "what is the enrollment of undergraduates at",
+   "who publicly wanted peace with"
+  ],
+  "old_gold_relation": "spouse",
+  "gold_template": "spouse",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop3__650050_88460_30152_20999",
+  "step": 4,
+  "main": "How were people from whom the new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the natural boundary between Thailand and A Doi's country?",
+  "gold": [
+   {
+    "value": "the Portuguese",
+    "old": 42,
+    "new": 12,
+    "priority": [
+     0,
+     10,
+     0,
+     -90
+    ],
+    "sentence": "The Somali Muslim Ajuran Empire, allied with the Ottomans, defied the Portuguese economic monopoly in the Indian Ocean by employing a new coinage which followed the Ottoman pattern, thus proclaiming an attitude of economic independence in regard to the Portuguese."
+   },
+   {
+    "value": "Myanmar",
+    "old": 8,
+    "new": 2,
+    "priority": [
+     1,
+     5,
+     -1,
+     0
+    ],
+    "sentence": "Myanmar (also known as Burma) is the northwestern-most country of mainland Southeast Asia, bordering China, India, Bangladesh, Thailand and Laos."
+   }
+  ],
+  "old_top": [
+   "the somali muslim ajuran empire",
+   "thailand",
+   "doi",
+   "ottomans",
+   "portuguese",
+   "the indian ocean",
+   "ottoman",
+   "myanmar",
+   "burma",
+   "southeast asia",
+   "china",
+   "india"
+  ],
+  "new_top": [
+   "china",
+   "myanmar",
+   "ottomans",
+   "ottoman",
+   "the indian ocean",
+   "portuguese",
+   "india",
+   "bangladesh",
+   "burma",
+   "southeast asia",
+   "laos",
+   "the portuguese"
+  ],
+  "old_relations": [
+   "How many live in",
+   "Who is 's mother",
+   "What percent were born outside of",
+   "who is the new elected president of",
+   "when did latvia gain independence from"
+  ],
+  "new_relations": [
+   "how many live in",
+   "who is s mother",
+   "who is the new elected president of",
+   "what percent were born outside of",
+   "country"
+  ],
+  "old_gold_relation": "How were the expelled from",
+  "gold_template": "how were the expelled from",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop3__507819_88460_30152_20999",
+  "step": 4,
+  "main": "How were the same people who the Somali Muslim Ajuran Empire declared independence from expelled from the natural boundary between Thailand and the country where Route 3 is found?",
+  "gold": [
+   {
+    "value": "the Portuguese",
+    "old": 47,
+    "new": 12,
+    "priority": [
+     0,
+     6,
+     0,
+     -90
+    ],
+    "sentence": "The Somali Muslim Ajuran Empire, allied with the Ottomans, defied the Portuguese economic monopoly in the Indian Ocean by employing a new coinage which followed the Ottoman pattern, thus proclaiming an attitude of economic independence in regard to the Portuguese."
+   },
+   {
+    "value": "Myanmar",
+    "old": 10,
+    "new": 1,
+    "priority": [
+     1,
+     5,
+     -1,
+     0
+    ],
+    "sentence": "Myanmar (also known as Burma) is the northwestern-most country of mainland Southeast Asia, bordering China, India, Bangladesh, Thailand and Laos."
+   }
+  ],
+  "old_top": [
+   "the somali muslim ajuran empire",
+   "thailand",
+   "route 3",
+   "laos",
+   "china",
+   "ottomans",
+   "portuguese",
+   "the indian ocean",
+   "ottoman",
+   "myanmar",
+   "burma",
+   "southeast asia"
+  ],
+  "new_top": [
+   "myanmar",
+   "laos",
+   "india",
+   "bangladesh",
+   "china",
+   "portuguese",
+   "burma",
+   "the indian ocean",
+   "ottoman",
+   "ottomans",
+   "southeast asia",
+   "the portuguese"
+  ],
+  "old_relations": [
+   "when did muslim armies invade and",
+   "when did latvia gain independence from",
+   "when did ukraine gain independence from",
+   "what is the size of in square miles",
+   "How many live in"
+  ],
+  "new_relations": [
+   "when did muslim armies invade and",
+   "how many live in",
+   "when did gpe enter",
+   "when did gpe gain independence from",
+   "when did ukraine gain independence from"
+  ],
+  "old_gold_relation": "How were the expelled from",
+  "gold_template": "how were the expelled from",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop1__342858_131850_33952_34109",
+  "step": 3,
+  "main": "What is the PBS station in the second largest city in the state where Yuma's Library District is located?",
+  "gold": [
+   {
+    "value": "Arizona",
+    "old": 20,
+    "new": 1,
+    "priority": [
+     1,
+     4,
+     0,
+     -12
+    ],
+    "sentence": "The Yuma County Library District serves the population of Yuma County, Arizona."
+   }
+  ],
+  "old_top": [
+   "pbs",
+   "second",
+   "yuma",
+   "library district",
+   "today",
+   "nearly 80 000 square foot",
+   "main library",
+   "foothills",
+   "somerton",
+   "san luis",
+   "wellton",
+   "sunset park"
+  ],
+  "new_top": [
+   "arizona",
+   "san luis",
+   "somerton",
+   "wellton",
+   "main library",
+   "sunset park",
+   "yuma county",
+   "foothills",
+   "yuma library",
+   "downtown yuma",
+   "colorado",
+   "united states"
+  ],
+  "old_relations": [
+   "when was the mgm grand built in",
+   "what was the first hotel built in",
+   "how many lds stakes are in",
+   "Live in performer",
+   "how many bullets where shot in"
+  ],
+  "new_relations": [
+   "when did the second world war end in",
+   "performer",
+   "capital",
+   "when was the mgm grand built in",
+   "which was the first tube station in"
+  ],
+  "old_gold_relation": "What is the second largest city in",
+  "gold_template": "what is the second largest city in",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "4hop1__360072_508773_85832_745702",
+  "step": 3,
+  "main": "Who is the child of the Italian navigator who sailed for England and explored the eastern coast of the continent Francisco Bojado's birthplace is located?",
+  "gold": [
+   {
+    "value": "North America",
+    "old": 19,
+    "new": 6,
+    "priority": [
+     1,
+     4,
+     0,
+     -32
+    ],
+    "sentence": "Paula Santiago (born 1969 in Guadalajara) is a Mexican mixed media artist whose works have been displayed at the Monterrey Museum of Modern Art and several galleries in Europe and North America."
+   }
+  ],
+  "old_top": [
+   "italian",
+   "england",
+   "francisco bojado s",
+   "francisco bojado",
+   "may 11 1983",
+   "guadalajara",
+   "jalisco",
+   "mexico",
+   "mexican",
+   "light",
+   "2000",
+   "olympic games"
+  ],
+  "new_top": [
+   "mexico",
+   "paula santiago",
+   "europe",
+   "jalisco",
+   "guadalajara",
+   "north america",
+   "modern art",
+   "the monterrey museum of modern art",
+   "olympic games",
+   "light",
+   "the monterrey museum",
+   "youth world"
+  ],
+  "old_relations": [
+   "who explored the main land of",
+   "Besides Germany and , where else is Lake Constance",
+   "Prince Bernhard of the child",
+   "country of citizenship",
+   "who began exploration of 's atlantic coast"
+  ],
+  "new_relations": [
+   "child",
+   "country of citizenship",
+   "who explored the main land of",
+   "who began exploration of s loc coast",
+   "besides gpe and where else is loc"
+  ],
+  "old_gold_relation": "who was the italian navigator sailing for england that explored the eastern coast of",
+  "gold_template": "who was the italian navigator sailing for england that explored the eastern coast of",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "2hop__55129_80460",
+  "step": 2,
+  "main": "What is the current population in 2017 of the country being the defending champions of champions trophy?",
+  "gold": [
+   {
+    "value": "Pakistan",
+    "old": 14,
+    "new": 7,
+    "priority": [
+     1,
+     1,
+     0,
+     -55
+    ],
+    "sentence": "Current champion Pakistan (1st title) Most successful Australia India (2 times winner each)"
+   }
+  ],
+  "old_top": [
+   "2017",
+   "india",
+   "2002",
+   "sri lanka",
+   "administrator international cricket council format one day",
+   "first",
+   "1998",
+   "bangladesh",
+   "england",
+   "wales",
+   "2021",
+   "13"
+  ],
+  "new_top": [
+   "india",
+   "bangladesh",
+   "wales",
+   "england",
+   "first",
+   "sri lanka",
+   "pakistan",
+   "australia",
+   "chris gayle",
+   "one day",
+   "administrator international cricket council format one day",
+   "kyle mills"
+  ],
+  "old_relations": [
+   "what is the population of the area",
+   "In what city was born",
+   "what is the official name of the country sometimes known as",
+   "In what year did die",
+   "who is the current prime minister of"
+  ],
+  "new_relations": [
+   "what is the population of the area",
+   "who is the current prime minister of",
+   "who is the current chief justice of",
+   "what is the current official currency in",
+   "in what city was born"
+  ],
+  "old_gold_relation": "what is the current population of 2017",
+  "gold_template": "what is the current population of 2017",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop2__104979_23308_28343",
+  "step": 3,
+  "main": "When did the troops of the country blamed for the stagnation and failure of the Tripartite discussion leave the country known for Afghan bread?",
+  "gold": [
+   {
+    "value": "the Soviets",
+    "old": 38,
+    "new": 15,
+    "priority": [
+     0,
+     5,
+     0,
+     -150
+    ],
+    "sentence": "The discussion about a definition of \"indirect aggression\" became one of the sticking points between the parties, and by mid-July, the tripartite political negotiations effectively stalled, while the parties agreed to start negotiations on a military agreement, which the Soviets insisted must be entered into simultaneously with any political agreement."
+   },
+   {
+    "value": "Afghanistan",
+    "old": 8,
+    "new": 8,
+    "priority": [
+     1,
+     3,
+     -1,
+     -9
+    ],
+    "sentence": "نان افغانی), is the national bread of Afghanistan."
+   }
+  ],
+  "old_top": [
+   "afghan",
+   "one",
+   "mid july",
+   "soviets",
+   "european",
+   "german",
+   "افغانی",
+   "afghanistan",
+   "the end of may",
+   "mid june",
+   "britain",
+   "soviet"
+  ],
+  "new_top": [
+   "germany",
+   "mid",
+   "britain",
+   "pakistan",
+   "ussr",
+   "soviets",
+   "finland",
+   "afghanistan",
+   "naan",
+   "kpk",
+   "the soviet union",
+   "baltic"
+  ],
+  "old_relations": [
+   "when did muslim armies invade and",
+   "spouse",
+   "when did education become free in the",
+   "what part of the world is in",
+   "when did the chemical attack in happen 2017"
+  ],
+  "new_relations": [
+   "when did muslim armies invade and",
+   "what effort was the canadian military known for in",
+   "what part of the world is in",
+   "when did the chemical attack in happen 2017",
+   "spouse"
+  ],
+  "old_gold_relation": "When did the leave",
+  "gold_template": "when did the leave",
+  "old_b": false,
+  "new_b": false,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ },
+ {
+  "id": "3hop2__30152_105895_20999",
+  "step": 3,
+  "main": "What forced the departure from the country responsible for Phoe Pyonn Cho of the people once defied by new coinage?",
+  "gold": [
+   {
+    "value": "the Portuguese",
+    "old": 31,
+    "new": 8,
+    "priority": [
+     0,
+     6,
+     -1,
+     -90
+    ],
+    "sentence": "The Somali Muslim Ajuran Empire, allied with the Ottomans, defied the Portuguese economic monopoly in the Indian Ocean by employing a new coinage which followed the Ottoman pattern, thus proclaiming an attitude of economic independence in regard to the Portuguese."
+   },
+   {
+    "value": "Myanmar",
+    "old": 8,
+    "new": 1,
+    "priority": [
+     1,
+     4,
+     0,
+     -6
+    ],
+    "sentence": "Phoe Pyonn Cho is a 1955 Myanmar drama film directed by Mya Maung."
+   }
+  ],
+  "old_top": [
+   "pyonn cho",
+   "the somali muslim ajuran empire",
+   "ottomans",
+   "portuguese",
+   "the indian ocean",
+   "ottoman",
+   "1955",
+   "myanmar",
+   "mya maung",
+   "western european",
+   "1488",
+   "the 16th century"
+  ],
+  "new_top": [
+   "myanmar",
+   "mya maung",
+   "best actor",
+   "myanmar academy awards",
+   "portuguese",
+   "best film",
+   "the indian ocean",
+   "the portuguese",
+   "ottoman",
+   "ottomans",
+   "the ottomans",
+   "three myanmar academy awards"
+  ],
+  "old_relations": [
+   "How many live in",
+   "In which century did invade Afghanistan",
+   "who was the oldest elected president of",
+   "how many stars are on the flag of",
+   "Once Upon a Time in producer"
+  ],
+  "new_relations": [
+   "how many live in",
+   "in which century did invade gpe",
+   "who was the oldest elected president of",
+   "how many stars are on the flag of",
+   "producer"
+  ],
+  "old_gold_relation": "How were the expelled from",
+  "gold_template": "how were the expelled from",
+  "old_b": false,
+  "new_b": true,
+  "old_r": false,
+  "rescored_r": false,
+  "new_r": false
+ }
+]
